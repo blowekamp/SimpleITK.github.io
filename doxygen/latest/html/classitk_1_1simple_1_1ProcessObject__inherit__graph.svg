@@ -175,57 +175,57 @@ var sectionId = 'dynsection-0';
 </a>
 </g>
 </g>
-<!-- Node310 -->
-<g id="Node000310" class="node">
-<title>Node310</title>
-<g id="a_Node000310"><a xlink:href="classitk_1_1simple_1_1ImageReaderBase.html" target="_top" xlink:title="An abstract base class for image readers.">
+<!-- Node311 -->
+<g id="Node000311" class="node">
+<title>Node311</title>
+<g id="a_Node000311"><a xlink:href="classitk_1_1simple_1_1ImageReaderBase.html" target="_top" xlink:title="An abstract base class for image readers.">
 <polygon fill="#fff0f0" stroke="red" points="520.5,-875.5 356.5,-875.5 356.5,-856.5 520.5,-856.5 520.5,-875.5"/>
 <text text-anchor="middle" x="438.5" y="-863.5" font-family="Helvetica,sans-Serif" font-size="10.00">itk::simple::ImageReaderBase</text>
 </a>
 </g>
 </g>
-<!-- Node1&#45;&gt;Node310 -->
-<g id="edge46_Node000001_Node000310" class="edge">
-<title>Node1&#45;&gt;Node310</title>
-<g id="a_edge46_Node000001_Node000310"><a xlink:title=" ">
+<!-- Node1&#45;&gt;Node311 -->
+<g id="edge46_Node000001_Node000311" class="edge">
+<title>Node1&#45;&gt;Node311</title>
+<g id="a_edge46_Node000001_Node000311"><a xlink:title=" ">
 <path fill="none" stroke="#63b8ff" d="M271.99,-925.27C293.03,-912.68 325.08,-894.9 355,-884 364.09,-880.69 373.98,-877.89 383.65,-875.55"/>
 <polygon fill="#63b8ff" stroke="#63b8ff" points="270.15,-922.3 263.42,-930.49 273.79,-928.28 270.15,-922.3"/>
-</a>
-</g>
-</g>
-<!-- Node314 -->
-<g id="Node000314" class="node">
-<title>Node314</title>
-<g id="a_Node000314"><a xlink:href="classitk_1_1simple_1_1ImageRegistrationMethod.html" target="_top" xlink:title="An interface method to the modular ITKv4 registration framework.">
-<polygon fill="white" stroke="#666666" points="520.5,-838 356.5,-838 356.5,-808 520.5,-808 520.5,-838"/>
-<text text-anchor="start" x="364.5" y="-826" font-family="Helvetica,sans-Serif" font-size="10.00">itk::simple::ImageRegistration</text>
-<text text-anchor="middle" x="438.5" y="-815" font-family="Helvetica,sans-Serif" font-size="10.00">Method</text>
-</a>
-</g>
-</g>
-<!-- Node1&#45;&gt;Node314 -->
-<g id="edge47_Node000001_Node000314" class="edge">
-<title>Node1&#45;&gt;Node314</title>
-<g id="a_edge47_Node000001_Node000314"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M263.66,-922.81C282.92,-901.98 318.12,-867.17 355,-847 361.15,-843.64 367.82,-840.7 374.62,-838.14"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="260.99,-920.54 256.86,-930.3 266.17,-925.24 260.99,-920.54"/>
 </a>
 </g>
 </g>
 <!-- Node315 -->
 <g id="Node000315" class="node">
 <title>Node315</title>
-<g id="a_Node000315"><a xlink:href="classitk_1_1simple_1_1ImageSeriesWriter.html" target="_top" xlink:title="Writer series of image from a SimpleITK image.">
+<g id="a_Node000315"><a xlink:href="classitk_1_1simple_1_1ImageRegistrationMethod.html" target="_top" xlink:title="An interface method to the modular ITKv4 registration framework.">
+<polygon fill="white" stroke="#666666" points="520.5,-838 356.5,-838 356.5,-808 520.5,-808 520.5,-838"/>
+<text text-anchor="start" x="364.5" y="-826" font-family="Helvetica,sans-Serif" font-size="10.00">itk::simple::ImageRegistration</text>
+<text text-anchor="middle" x="438.5" y="-815" font-family="Helvetica,sans-Serif" font-size="10.00">Method</text>
+</a>
+</g>
+</g>
+<!-- Node1&#45;&gt;Node315 -->
+<g id="edge47_Node000001_Node000315" class="edge">
+<title>Node1&#45;&gt;Node315</title>
+<g id="a_edge47_Node000001_Node000315"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M263.66,-922.81C282.92,-901.98 318.12,-867.17 355,-847 361.15,-843.64 367.82,-840.7 374.62,-838.14"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="260.99,-920.54 256.86,-930.3 266.17,-925.24 260.99,-920.54"/>
+</a>
+</g>
+</g>
+<!-- Node316 -->
+<g id="Node000316" class="node">
+<title>Node316</title>
+<g id="a_Node000316"><a xlink:href="classitk_1_1simple_1_1ImageSeriesWriter.html" target="_top" xlink:title="Writer series of image from a SimpleITK image.">
 <polygon fill="white" stroke="#666666" points="506,-790 371,-790 371,-760 506,-760 506,-790"/>
 <text text-anchor="start" x="379" y="-778" font-family="Helvetica,sans-Serif" font-size="10.00">itk::simple::ImageSeries</text>
 <text text-anchor="middle" x="438.5" y="-767" font-family="Helvetica,sans-Serif" font-size="10.00">Writer</text>
 </a>
 </g>
 </g>
-<!-- Node1&#45;&gt;Node315 -->
-<g id="edge48_Node000001_Node000315" class="edge">
-<title>Node1&#45;&gt;Node315</title>
-<g id="a_edge48_Node000001_Node000315"><a xlink:title=" ">
+<!-- Node1&#45;&gt;Node316 -->
+<g id="edge48_Node000001_Node000316" class="edge">
+<title>Node1&#45;&gt;Node316</title>
+<g id="a_edge48_Node000001_Node000316"><a xlink:title=" ">
 <path fill="none" stroke="#63b8ff" d="M257.5,-921.39C273.1,-891.13 308.03,-831.38 355,-799 360.04,-795.53 365.57,-792.55 371.33,-790.01"/>
 <polygon fill="#63b8ff" stroke="#63b8ff" points="254.32,-919.93 252.97,-930.44 260.58,-923.07 254.32,-919.93"/>
 </a>

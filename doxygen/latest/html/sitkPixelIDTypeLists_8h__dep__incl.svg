@@ -47,7 +47,7 @@
   </g>
 </defs>
 <script type="application/ecmascript">
-var viewWidth = 6488;
+var viewWidth = 6536;
 var viewHeight = 324;
 var sectionId = 'dynsection-1';
 </script>
@@ -59,8 +59,8 @@ var sectionId = 'dynsection-1';
 <g id="Node000001" class="node">
 <title>Node1</title>
 <g id="a_Node000001"><a xlink:title=" ">
-<polygon fill="#999999" stroke="#666666" points="5902,-316 5780,-316 5780,-297 5902,-297 5902,-316"/>
-<text text-anchor="middle" x="5841" y="-304" font-family="Helvetica,sans-Serif" font-size="10.00">sitkPixelIDTypeLists.h</text>
+<polygon fill="#999999" stroke="#666666" points="5950,-316 5828,-316 5828,-297 5950,-297 5950,-316"/>
+<text text-anchor="middle" x="5889" y="-304" font-family="Helvetica,sans-Serif" font-size="10.00">sitkPixelIDTypeLists.h</text>
 </a>
 </g>
 </g>
@@ -68,8 +68,8 @@ var sectionId = 'dynsection-1';
 <g id="Node000002" class="node">
 <title>Node2</title>
 <g id="a_Node000002"><a xlink:href="SimpleITK_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="6251.5,-19 6176.5,-19 6176.5,0 6251.5,0 6251.5,-19"/>
-<text text-anchor="middle" x="6214" y="-7" font-family="Helvetica,sans-Serif" font-size="10.00">SimpleITK.h</text>
+<polygon fill="white" stroke="#666666" points="6299.5,-19 6224.5,-19 6224.5,0 6299.5,0 6299.5,-19"/>
+<text text-anchor="middle" x="6262" y="-7" font-family="Helvetica,sans-Serif" font-size="10.00">SimpleITK.h</text>
 </a>
 </g>
 </g>
@@ -77,8 +77,8 @@ var sectionId = 'dynsection-1';
 <g id="edge1_Node000001_Node000002" class="edge">
 <title>Node1&#45;&gt;Node2</title>
 <g id="a_edge1_Node000001_Node000002"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M5769.43,-305.01C5102.53,-300.37 0,-262.34 0,-186.5 0,-186.5 0,-186.5 0,-129.5 0,-90.59 12.08,-74.08 46,-55 117.22,-14.93 5664.49,-10.81 6176.27,-10.52"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="5769.82,-308.52 5779.84,-305.09 5769.87,-301.52 5769.82,-308.52"/>
+<path fill="none" stroke="#63b8ff" d="M5817.36,-305.02C5147.13,-300.47 0,-262.98 0,-186.5 0,-186.5 0,-186.5 0,-129.5 0,-90.59 12.08,-74.08 46,-55 117.79,-14.61 5711.08,-10.78 6224.37,-10.52"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="5817.8,-308.53 5827.83,-305.1 5817.85,-301.53 5817.8,-308.53"/>
 </a>
 </g>
 </g>
@@ -86,9 +86,9 @@ var sectionId = 'dynsection-1';
 <g id="Node000003" class="node">
 <title>Node3</title>
 <g id="a_Node000003"><a xlink:href="sitkMemberFunctionFactoryBase_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="5917,-261 5765,-261 5765,-231 5917,-231 5917,-261"/>
-<text text-anchor="start" x="5773" y="-249" font-family="Helvetica,sans-Serif" font-size="10.00">sitkMemberFunctionFactory</text>
-<text text-anchor="middle" x="5841" y="-238" font-family="Helvetica,sans-Serif" font-size="10.00">Base.h</text>
+<polygon fill="white" stroke="#666666" points="5965,-261 5813,-261 5813,-231 5965,-231 5965,-261"/>
+<text text-anchor="start" x="5821" y="-249" font-family="Helvetica,sans-Serif" font-size="10.00">sitkMemberFunctionFactory</text>
+<text text-anchor="middle" x="5889" y="-238" font-family="Helvetica,sans-Serif" font-size="10.00">Base.h</text>
 </a>
 </g>
 </g>
@@ -96,26 +96,26 @@ var sectionId = 'dynsection-1';
 <g id="edge2_Node000001_Node000003" class="edge">
 <title>Node1&#45;&gt;Node3</title>
 <g id="a_edge2_Node000001_Node000003"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M5841,-286.65C5841,-278.36 5841,-268.78 5841,-261.11"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="5837.5,-286.87 5841,-296.87 5844.5,-286.87 5837.5,-286.87"/>
+<path fill="none" stroke="#63b8ff" d="M5889,-286.65C5889,-278.36 5889,-268.78 5889,-261.11"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="5885.5,-286.87 5889,-296.87 5892.5,-286.87 5885.5,-286.87"/>
 </a>
 </g>
 </g>
-<!-- Node350 -->
-<g id="Node000350" class="node">
-<title>Node350</title>
-<g id="a_Node000350"><a xlink:href="sitkPixelIDValues_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="6103,-255.5 5993,-255.5 5993,-236.5 6103,-236.5 6103,-255.5"/>
-<text text-anchor="middle" x="6048" y="-243.5" font-family="Helvetica,sans-Serif" font-size="10.00">sitkPixelIDValues.h</text>
+<!-- Node351 -->
+<g id="Node000351" class="node">
+<title>Node351</title>
+<g id="a_Node000351"><a xlink:href="sitkPixelIDValues_8h.html" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="6151,-255.5 6041,-255.5 6041,-236.5 6151,-236.5 6151,-255.5"/>
+<text text-anchor="middle" x="6096" y="-243.5" font-family="Helvetica,sans-Serif" font-size="10.00">sitkPixelIDValues.h</text>
 </a>
 </g>
 </g>
-<!-- Node1&#45;&gt;Node350 -->
-<g id="edge56_Node000001_Node000350" class="edge">
-<title>Node1&#45;&gt;Node350</title>
-<g id="a_edge56_Node000001_Node000350"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M5880.8,-294.25C5920.83,-282.94 5981.67,-265.75 6017.86,-255.52"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="5879.77,-290.91 5871.1,-296.99 5881.67,-297.64 5879.77,-290.91"/>
+<!-- Node1&#45;&gt;Node351 -->
+<g id="edge56_Node000001_Node000351" class="edge">
+<title>Node1&#45;&gt;Node351</title>
+<g id="a_edge56_Node000001_Node000351"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M5928.8,-294.25C5968.83,-282.94 6029.67,-265.75 6065.86,-255.52"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="5927.77,-290.91 5919.1,-296.99 5929.67,-297.64 5927.77,-290.91"/>
 </a>
 </g>
 </g>
@@ -123,8 +123,8 @@ var sectionId = 'dynsection-1';
 <g id="Node000004" class="node">
 <title>Node4</title>
 <g id="a_Node000004"><a xlink:href="sitkDetail_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="5877.5,-195 5804.5,-195 5804.5,-176 5877.5,-176 5877.5,-195"/>
-<text text-anchor="middle" x="5841" y="-183" font-family="Helvetica,sans-Serif" font-size="10.00">sitkDetail.h</text>
+<polygon fill="white" stroke="#666666" points="5925.5,-195 5852.5,-195 5852.5,-176 5925.5,-176 5925.5,-195"/>
+<text text-anchor="middle" x="5889" y="-183" font-family="Helvetica,sans-Serif" font-size="10.00">sitkDetail.h</text>
 </a>
 </g>
 </g>
@@ -132,8 +132,8 @@ var sectionId = 'dynsection-1';
 <g id="edge3_Node000003_Node000004" class="edge">
 <title>Node3&#45;&gt;Node4</title>
 <g id="a_edge3_Node000003_Node000004"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M5841,-220.75C5841,-211.72 5841,-202.03 5841,-195.27"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="5837.5,-220.84 5841,-230.84 5844.5,-220.84 5837.5,-220.84"/>
+<path fill="none" stroke="#63b8ff" d="M5889,-220.75C5889,-211.72 5889,-202.03 5889,-195.27"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="5885.5,-220.84 5889,-230.84 5892.5,-220.84 5885.5,-220.84"/>
 </a>
 </g>
 </g>
@@ -141,7 +141,7 @@ var sectionId = 'dynsection-1';
 <g id="Node000005" class="node">
 <title>Node5</title>
 <g id="a_Node000005"><a xlink:href="sitkDualMemberFunctionFactory_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="3545,-140 3363,-140 3363,-121 3545,-121 3545,-140"/>
+<polygon fill="#fff0f0" stroke="red" points="3545,-140 3363,-140 3363,-121 3545,-121 3545,-140"/>
 <text text-anchor="middle" x="3454" y="-128" font-family="Helvetica,sans-Serif" font-size="10.00">sitkDualMemberFunctionFactory.h</text>
 </a>
 </g>
@@ -150,26 +150,26 @@ var sectionId = 'dynsection-1';
 <g id="edge54_Node000003_Node000005" class="edge">
 <title>Node3&#45;&gt;Node5</title>
 <g id="a_edge54_Node000003_Node000005"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M5754.82,-240.9C5383.96,-223.27 3925.57,-153.92 3545.15,-135.83"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="5754.8,-244.41 5764.95,-241.38 5755.13,-237.41 5754.8,-244.41"/>
+<path fill="none" stroke="#63b8ff" d="M5802.78,-240.98C5426.64,-223.45 3931.05,-153.74 3545.2,-135.75"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="5802.63,-244.48 5812.78,-241.45 5802.95,-237.49 5802.63,-244.48"/>
 </a>
 </g>
 </g>
-<!-- Node349 -->
-<g id="Node000349" class="node">
-<title>Node349</title>
-<g id="a_Node000349"><a xlink:href="sitkMemberFunctionFactory_8h.html" target="_top" xlink:title=" ">
-<polygon fill="#fff0f0" stroke="red" points="6138.5,-140 5979.5,-140 5979.5,-121 6138.5,-121 6138.5,-140"/>
-<text text-anchor="middle" x="6059" y="-128" font-family="Helvetica,sans-Serif" font-size="10.00">sitkMemberFunctionFactory.h</text>
+<!-- Node350 -->
+<g id="Node000350" class="node">
+<title>Node350</title>
+<g id="a_Node000350"><a xlink:href="sitkMemberFunctionFactory_8h.html" target="_top" xlink:title=" ">
+<polygon fill="#fff0f0" stroke="red" points="6186.5,-140 6027.5,-140 6027.5,-121 6186.5,-121 6186.5,-140"/>
+<text text-anchor="middle" x="6107" y="-128" font-family="Helvetica,sans-Serif" font-size="10.00">sitkMemberFunctionFactory.h</text>
 </a>
 </g>
 </g>
-<!-- Node3&#45;&gt;Node349 -->
-<g id="edge55_Node000003_Node000349" class="edge">
-<title>Node3&#45;&gt;Node349</title>
-<g id="a_edge55_Node000003_Node000349"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M5862.25,-223.77C5878.32,-208.7 5901.57,-188.93 5925,-176 5955.59,-159.13 5993.64,-147.25 6021.37,-140.03"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="5859.77,-221.3 5854.96,-230.74 5864.61,-226.36 5859.77,-221.3"/>
+<!-- Node3&#45;&gt;Node350 -->
+<g id="edge55_Node000003_Node000350" class="edge">
+<title>Node3&#45;&gt;Node350</title>
+<g id="a_edge55_Node000003_Node000350"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M5910.25,-223.77C5926.32,-208.7 5949.57,-188.93 5973,-176 6003.59,-159.13 6041.64,-147.25 6069.37,-140.03"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="5907.77,-221.3 5902.96,-230.74 5912.61,-226.36 5907.77,-221.3"/>
 </a>
 </g>
 </g>
@@ -177,8 +177,8 @@ var sectionId = 'dynsection-1';
 <g id="edge4_Node000004_Node000002" class="edge">
 <title>Node4&#45;&gt;Node2</title>
 <g id="a_edge4_Node000004_Node000002"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M5794.19,-184.61C5251.15,-185.74 163.63,-193.48 57,-85 47.65,-75.49 47.61,-64.46 57,-55 85.74,-26.05 5664.42,-11.83 6176.46,-10.59"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="5794.41,-188.11 5804.4,-184.59 5794.39,-181.11 5794.41,-188.11"/>
+<path fill="none" stroke="#63b8ff" d="M5842.22,-184.61C5296.88,-185.83 164.55,-194.4 57,-85 47.65,-75.49 47.61,-64.46 57,-55 85.97,-25.82 5708.13,-11.81 6224.17,-10.59"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="5842.48,-188.11 5852.47,-184.59 5842.46,-181.11 5842.48,-188.11"/>
 </a>
 </g>
 </g>
@@ -186,53 +186,53 @@ var sectionId = 'dynsection-1';
 <g id="edge5_Node000004_Node000005" class="edge">
 <title>Node4&#45;&gt;Node5</title>
 <g id="a_edge5_Node000004_Node000005"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M5794.26,-183.46C5503.39,-177 3940.56,-142.3 3545.02,-133.52"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="5794.39,-186.97 5804.46,-183.69 5794.54,-179.97 5794.39,-186.97"/>
+<path fill="none" stroke="#63b8ff" d="M5841.85,-183.47C5546.08,-177.04 3946.31,-142.22 3545.23,-133.49"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="5842.14,-186.98 5852.21,-183.7 5842.29,-179.98 5842.14,-186.98"/>
 </a>
 </g>
 </g>
-<!-- Node48 -->
-<g id="Node000048" class="node">
-<title>Node48</title>
-<g id="a_Node000048"><a xlink:href="sitkImage_8h.html" target="_top" xlink:title=" ">
-<polygon fill="#fff0f0" stroke="red" points="6336,-140 6262,-140 6262,-121 6336,-121 6336,-140"/>
-<text text-anchor="middle" x="6299" y="-128" font-family="Helvetica,sans-Serif" font-size="10.00">sitkImage.h</text>
+<!-- Node49 -->
+<g id="Node000049" class="node">
+<title>Node49</title>
+<g id="a_Node000049"><a xlink:href="sitkImage_8h.html" target="_top" xlink:title=" ">
+<polygon fill="#fff0f0" stroke="red" points="6384,-140 6310,-140 6310,-121 6384,-121 6384,-140"/>
+<text text-anchor="middle" x="6347" y="-128" font-family="Helvetica,sans-Serif" font-size="10.00">sitkImage.h</text>
 </a>
 </g>
 </g>
-<!-- Node4&#45;&gt;Node48 -->
-<g id="edge46_Node000004_Node000048" class="edge">
-<title>Node4&#45;&gt;Node48</title>
-<g id="a_edge46_Node000004_Node000048"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M5887.75,-179.09C5978.94,-168.54 6178.86,-145.4 6261.8,-135.8"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="5887.24,-175.63 5877.71,-180.25 5888.04,-182.58 5887.24,-175.63"/>
+<!-- Node4&#45;&gt;Node49 -->
+<g id="edge46_Node000004_Node000049" class="edge">
+<title>Node4&#45;&gt;Node49</title>
+<g id="a_edge46_Node000004_Node000049"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M5935.75,-179.09C6026.94,-168.54 6226.86,-145.4 6309.8,-135.8"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="5935.24,-175.63 5925.71,-180.25 5936.04,-182.58 5935.24,-175.63"/>
 </a>
 </g>
 </g>
-<!-- Node326 -->
-<g id="Node000326" class="node">
-<title>Node326</title>
-<g id="a_Node000326"><a xlink:href="sitkImageRegistrationMethod_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="6462,-79.5 6292,-79.5 6292,-60.5 6462,-60.5 6462,-79.5"/>
-<text text-anchor="middle" x="6377" y="-67.5" font-family="Helvetica,sans-Serif" font-size="10.00">sitkImageRegistrationMethod.h</text>
+<!-- Node327 -->
+<g id="Node000327" class="node">
+<title>Node327</title>
+<g id="a_Node000327"><a xlink:href="sitkImageRegistrationMethod_8h.html" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="6510,-79.5 6340,-79.5 6340,-60.5 6510,-60.5 6510,-79.5"/>
+<text text-anchor="middle" x="6425" y="-67.5" font-family="Helvetica,sans-Serif" font-size="10.00">sitkImageRegistrationMethod.h</text>
 </a>
 </g>
 </g>
-<!-- Node4&#45;&gt;Node326 -->
-<g id="edge50_Node000004_Node000326" class="edge">
-<title>Node4&#45;&gt;Node326</title>
-<g id="a_edge50_Node000004_Node000326"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M5863.56,-170.53C5888.75,-155.63 5931.24,-132.63 5971,-121 6104.97,-81.8 6144.62,-103.28 6283,-85 6295.6,-83.34 6309.12,-81.41 6321.87,-79.52"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="5861.55,-167.64 5854.79,-175.8 5865.16,-173.64 5861.55,-167.64"/>
+<!-- Node4&#45;&gt;Node327 -->
+<g id="edge50_Node000004_Node000327" class="edge">
+<title>Node4&#45;&gt;Node327</title>
+<g id="a_edge50_Node000004_Node000327"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M5911.56,-170.53C5936.75,-155.63 5979.24,-132.63 6019,-121 6152.97,-81.8 6192.62,-103.28 6331,-85 6343.6,-83.34 6357.12,-81.41 6369.87,-79.52"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="5909.55,-167.64 5902.79,-175.8 5913.16,-173.64 5909.55,-167.64"/>
 </a>
 </g>
 </g>
-<!-- Node4&#45;&gt;Node349 -->
-<g id="edge51_Node000004_Node000349" class="edge">
-<title>Node4&#45;&gt;Node349</title>
-<g id="a_edge51_Node000004_Node000349"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M5885.98,-173.56C5926.81,-163.64 5986.2,-149.2 6023.7,-140.08"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="5884.92,-170.22 5876.03,-175.98 5886.57,-177.02 5884.92,-170.22"/>
+<!-- Node4&#45;&gt;Node350 -->
+<g id="edge51_Node000004_Node000350" class="edge">
+<title>Node4&#45;&gt;Node350</title>
+<g id="a_edge51_Node000004_Node000350"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M5933.98,-173.56C5974.81,-163.64 6034.2,-149.2 6071.7,-140.08"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="5932.92,-170.22 5924.03,-175.98 5934.57,-177.02 5932.92,-170.22"/>
 </a>
 </g>
 </g>
@@ -240,9 +240,9 @@ var sectionId = 'dynsection-1';
 <g id="Node000006" class="node">
 <title>Node6</title>
 <g id="a_Node000006"><a xlink:href="sitkAbsoluteValueDifferenceImageFilter_8h.html" target="_top" xlink:title=" ">
-<polygon fill="#fff0f0" stroke="red" points="4908.5,-85 4753.5,-85 4753.5,-55 4908.5,-55 4908.5,-85"/>
-<text text-anchor="start" x="4761.5" y="-73" font-family="Helvetica,sans-Serif" font-size="10.00">sitkAbsoluteValueDifference</text>
-<text text-anchor="middle" x="4831" y="-62" font-family="Helvetica,sans-Serif" font-size="10.00">ImageFilter.h</text>
+<polygon fill="#fff0f0" stroke="red" points="4956.5,-85 4801.5,-85 4801.5,-55 4956.5,-55 4956.5,-85"/>
+<text text-anchor="start" x="4809.5" y="-73" font-family="Helvetica,sans-Serif" font-size="10.00">sitkAbsoluteValueDifference</text>
+<text text-anchor="middle" x="4879" y="-62" font-family="Helvetica,sans-Serif" font-size="10.00">ImageFilter.h</text>
 </a>
 </g>
 </g>
@@ -250,8 +250,8 @@ var sectionId = 'dynsection-1';
 <g id="edge6_Node000005_Node000006" class="edge">
 <title>Node5&#45;&gt;Node6</title>
 <g id="a_edge6_Node000005_Node000006"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M3555.51,-130.3C3773.62,-131.09 4302.97,-127.92 4744,-85 4747.05,-84.7 4750.15,-84.37 4753.27,-84"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="3555.38,-126.8 3545.36,-130.26 3555.35,-133.8 3555.38,-126.8"/>
+<path fill="none" stroke="#63b8ff" d="M3555.16,-127.79C3824.04,-122.99 4552.32,-108.18 4792,-85 4795.05,-84.71 4798.15,-84.37 4801.27,-84.01"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="3554.95,-124.3 3545.01,-127.97 3555.07,-131.29 3554.95,-124.3"/>
 </a>
 </g>
 </g>
@@ -259,8 +259,8 @@ var sectionId = 'dynsection-1';
 <g id="Node000009" class="node">
 <title>Node9</title>
 <g id="a_Node000009"><a xlink:href="sitkAddImageFilter_8h.html" target="_top" xlink:title=" ">
-<polygon fill="#fff0f0" stroke="red" points="5043.5,-79.5 4926.5,-79.5 4926.5,-60.5 5043.5,-60.5 5043.5,-79.5"/>
-<text text-anchor="middle" x="4985" y="-67.5" font-family="Helvetica,sans-Serif" font-size="10.00">sitkAddImageFilter.h</text>
+<polygon fill="#fff0f0" stroke="red" points="5091.5,-79.5 4974.5,-79.5 4974.5,-60.5 5091.5,-60.5 5091.5,-79.5"/>
+<text text-anchor="middle" x="5033" y="-67.5" font-family="Helvetica,sans-Serif" font-size="10.00">sitkAddImageFilter.h</text>
 </a>
 </g>
 </g>
@@ -268,8 +268,8 @@ var sectionId = 'dynsection-1';
 <g id="edge7_Node000005_Node000009" class="edge">
 <title>Node5&#45;&gt;Node9</title>
 <g id="a_edge7_Node000005_Node000009"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M3555.47,-128.69C3841.85,-126.06 4652.74,-115.99 4917,-85 4927.65,-83.75 4939.12,-81.68 4949.54,-79.51"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="3555.06,-125.2 3545.09,-128.79 3555.12,-132.2 3555.06,-125.2"/>
+<path fill="none" stroke="#63b8ff" d="M3555.24,-128.81C3847.81,-126.45 4690.96,-117 4965,-85 4975.65,-83.76 4987.12,-81.68 4997.54,-79.51"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="3555.04,-125.31 3545.07,-128.89 3555.09,-132.31 3555.04,-125.31"/>
 </a>
 </g>
 </g>
@@ -277,8 +277,8 @@ var sectionId = 'dynsection-1';
 <g id="Node000011" class="node">
 <title>Node11</title>
 <g id="a_Node000011"><a xlink:href="sitkAndImageFilter_8h.html" target="_top" xlink:title=" ">
-<polygon fill="#fff0f0" stroke="red" points="5178.5,-79.5 5061.5,-79.5 5061.5,-60.5 5178.5,-60.5 5178.5,-79.5"/>
-<text text-anchor="middle" x="5120" y="-67.5" font-family="Helvetica,sans-Serif" font-size="10.00">sitkAndImageFilter.h</text>
+<polygon fill="#fff0f0" stroke="red" points="5226.5,-79.5 5109.5,-79.5 5109.5,-60.5 5226.5,-60.5 5226.5,-79.5"/>
+<text text-anchor="middle" x="5168" y="-67.5" font-family="Helvetica,sans-Serif" font-size="10.00">sitkAndImageFilter.h</text>
 </a>
 </g>
 </g>
@@ -286,8 +286,8 @@ var sectionId = 'dynsection-1';
 <g id="edge8_Node000005_Node000011" class="edge">
 <title>Node5&#45;&gt;Node11</title>
 <g id="a_edge8_Node000005_Node000011"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M3555.22,-129C3859.09,-127.13 4760.32,-118.82 5052,-85 5062.66,-83.76 5074.12,-81.7 5084.55,-79.52"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="3555.08,-125.5 3545.1,-129.06 3555.12,-132.5 3555.08,-125.5"/>
+<path fill="none" stroke="#63b8ff" d="M3555.54,-129.1C3865.83,-127.49 4798.68,-119.82 5100,-85 5110.66,-83.77 5122.12,-81.7 5132.55,-79.53"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="3555.19,-125.6 3545.21,-129.15 3555.23,-132.6 3555.19,-125.6"/>
 </a>
 </g>
 </g>
@@ -295,8 +295,8 @@ var sectionId = 'dynsection-1';
 <g id="Node000012" class="node">
 <title>Node12</title>
 <g id="a_Node000012"><a xlink:href="sitkAtan2ImageFilter_8h.html" target="_top" xlink:title=" ">
-<polygon fill="#fff0f0" stroke="red" points="5323.5,-79.5 5196.5,-79.5 5196.5,-60.5 5323.5,-60.5 5323.5,-79.5"/>
-<text text-anchor="middle" x="5260" y="-67.5" font-family="Helvetica,sans-Serif" font-size="10.00">sitkAtan2ImageFilter.h</text>
+<polygon fill="#fff0f0" stroke="red" points="5371.5,-79.5 5244.5,-79.5 5244.5,-60.5 5371.5,-60.5 5371.5,-79.5"/>
+<text text-anchor="middle" x="5308" y="-67.5" font-family="Helvetica,sans-Serif" font-size="10.00">sitkAtan2ImageFilter.h</text>
 </a>
 </g>
 </g>
@@ -304,8 +304,8 @@ var sectionId = 'dynsection-1';
 <g id="edge9_Node000005_Node000012" class="edge">
 <title>Node5&#45;&gt;Node12</title>
 <g id="a_edge9_Node000005_Node000012"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M3555.33,-129.08C3876.22,-127.4 4867.68,-119.48 5187,-85 5198.42,-83.77 5210.72,-81.7 5221.91,-79.53"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="3555.09,-125.58 3545.11,-129.13 3555.13,-132.58 3555.09,-125.58"/>
+<path fill="none" stroke="#63b8ff" d="M3555.57,-129.16C3882.59,-127.72 4905.97,-120.42 5235,-85 5246.42,-83.77 5258.72,-81.7 5269.91,-79.53"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="3555.15,-125.66 3545.16,-129.2 3555.18,-132.66 3555.15,-125.66"/>
 </a>
 </g>
 </g>
@@ -313,8 +313,8 @@ var sectionId = 'dynsection-1';
 <g id="Node000013" class="node">
 <title>Node13</title>
 <g id="a_Node000013"><a xlink:href="sitkCastImageFilter_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="6274,-79.5 6154,-79.5 6154,-60.5 6274,-60.5 6274,-79.5"/>
-<text text-anchor="middle" x="6214" y="-67.5" font-family="Helvetica,sans-Serif" font-size="10.00">sitkCastImageFilter.h</text>
+<polygon fill="white" stroke="#666666" points="6322,-79.5 6202,-79.5 6202,-60.5 6322,-60.5 6322,-79.5"/>
+<text text-anchor="middle" x="6262" y="-67.5" font-family="Helvetica,sans-Serif" font-size="10.00">sitkCastImageFilter.h</text>
 </a>
 </g>
 </g>
@@ -322,8 +322,8 @@ var sectionId = 'dynsection-1';
 <g id="edge10_Node000005_Node000013" class="edge">
 <title>Node5&#45;&gt;Node13</title>
 <g id="a_edge10_Node000005_Node000013"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M3555.27,-128.93C4013.81,-126.19 5884.47,-113.34 6145,-85 6155.94,-83.81 6167.71,-81.73 6178.38,-79.52"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="3555.01,-125.43 3545.03,-128.99 3555.05,-132.43 3555.01,-125.43"/>
+<path fill="none" stroke="#63b8ff" d="M3555.19,-128.96C4018.65,-126.33 5927.46,-113.85 6193,-85 6203.94,-83.81 6215.71,-81.73 6226.38,-79.53"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="3555.15,-125.46 3545.17,-129.02 3555.19,-132.46 3555.15,-125.46"/>
 </a>
 </g>
 </g>
@@ -331,8 +331,8 @@ var sectionId = 'dynsection-1';
 <g id="Node000014" class="node">
 <title>Node14</title>
 <g id="a_Node000014"><a xlink:href="sitkClampImageFilter_8h.html" target="_top" xlink:title=" ">
-<polygon fill="#fff0f0" stroke="red" points="5472,-79.5 5342,-79.5 5342,-60.5 5472,-60.5 5472,-79.5"/>
-<text text-anchor="middle" x="5407" y="-67.5" font-family="Helvetica,sans-Serif" font-size="10.00">sitkClampImageFilter.h</text>
+<polygon fill="#fff0f0" stroke="red" points="5520,-79.5 5390,-79.5 5390,-60.5 5520,-60.5 5520,-79.5"/>
+<text text-anchor="middle" x="5455" y="-67.5" font-family="Helvetica,sans-Serif" font-size="10.00">sitkClampImageFilter.h</text>
 </a>
 </g>
 </g>
@@ -340,8 +340,8 @@ var sectionId = 'dynsection-1';
 <g id="edge12_Node000005_Node000014" class="edge">
 <title>Node5&#45;&gt;Node14</title>
 <g id="a_edge12_Node000005_Node000014"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M3555.31,-129.25C3893.67,-128.07 4982.98,-121.47 5332,-85 5343.72,-83.77 5356.36,-81.71 5367.86,-79.54"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="3555.27,-125.75 3545.28,-129.28 3555.29,-132.75 3555.27,-125.75"/>
+<path fill="none" stroke="#63b8ff" d="M3555.22,-129.32C3899.12,-128.37 5021.13,-122.39 5380,-85 5391.73,-83.78 5404.36,-81.71 5415.86,-79.54"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="3555.02,-125.82 3545.03,-129.35 3555.04,-132.82 3555.02,-125.82"/>
 </a>
 </g>
 </g>
@@ -349,8 +349,8 @@ var sectionId = 'dynsection-1';
 <g id="Node000015" class="node">
 <title>Node15</title>
 <g id="a_Node000015"><a xlink:href="sitkDivideFloorImageFilter_8h.html" target="_top" xlink:title=" ">
-<polygon fill="#fff0f0" stroke="red" points="5645.5,-79.5 5490.5,-79.5 5490.5,-60.5 5645.5,-60.5 5645.5,-79.5"/>
-<text text-anchor="middle" x="5568" y="-67.5" font-family="Helvetica,sans-Serif" font-size="10.00">sitkDivideFloorImageFilter.h</text>
+<polygon fill="#fff0f0" stroke="red" points="5693.5,-79.5 5538.5,-79.5 5538.5,-60.5 5693.5,-60.5 5693.5,-79.5"/>
+<text text-anchor="middle" x="5616" y="-67.5" font-family="Helvetica,sans-Serif" font-size="10.00">sitkDivideFloorImageFilter.h</text>
 </a>
 </g>
 </g>
@@ -358,8 +358,8 @@ var sectionId = 'dynsection-1';
 <g id="edge13_Node000005_Node000015" class="edge">
 <title>Node5&#45;&gt;Node15</title>
 <g id="a_edge13_Node000005_Node000015"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M3555.04,-129.12C3910.29,-127.51 5100.92,-119.59 5481,-85 5494.56,-83.77 5509.21,-81.7 5522.55,-79.52"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="3555.01,-125.62 3545.03,-129.17 3555.04,-132.62 3555.01,-125.62"/>
+<path fill="none" stroke="#63b8ff" d="M3555.26,-129.18C3916.22,-127.76 5139.13,-120.38 5529,-85 5542.56,-83.77 5557.21,-81.7 5570.55,-79.53"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="3555.08,-125.68 3545.09,-129.22 3555.1,-132.68 3555.08,-125.68"/>
 </a>
 </g>
 </g>
@@ -367,8 +367,8 @@ var sectionId = 'dynsection-1';
 <g id="Node000016" class="node">
 <title>Node16</title>
 <g id="a_Node000016"><a xlink:href="sitkDivideImageFilter_8h.html" target="_top" xlink:title=" ">
-<polygon fill="#fff0f0" stroke="red" points="5794,-79.5 5664,-79.5 5664,-60.5 5794,-60.5 5794,-79.5"/>
-<text text-anchor="middle" x="5729" y="-67.5" font-family="Helvetica,sans-Serif" font-size="10.00">sitkDivideImageFilter.h</text>
+<polygon fill="#fff0f0" stroke="red" points="5842,-79.5 5712,-79.5 5712,-60.5 5842,-60.5 5842,-79.5"/>
+<text text-anchor="middle" x="5777" y="-67.5" font-family="Helvetica,sans-Serif" font-size="10.00">sitkDivideImageFilter.h</text>
 </a>
 </g>
 </g>
@@ -376,8 +376,8 @@ var sectionId = 'dynsection-1';
 <g id="edge14_Node000005_Node000016" class="edge">
 <title>Node5&#45;&gt;Node16</title>
 <g id="a_edge14_Node000005_Node000016"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M3555.02,-129.66C3929.59,-129.91 5238.81,-127.66 5654,-85 5665.73,-83.8 5678.36,-81.74 5689.86,-79.56"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="3555.02,-126.16 3545.01,-129.65 3555.01,-133.16 3555.02,-126.16"/>
+<path fill="none" stroke="#63b8ff" d="M3555.28,-129.71C3935.42,-130.17 5277.02,-128.57 5702,-85 5713.73,-83.8 5726.37,-81.74 5737.86,-79.57"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="3555.13,-126.21 3545.13,-129.7 3555.12,-133.21 3555.13,-126.21"/>
 </a>
 </g>
 </g>
@@ -385,8 +385,8 @@ var sectionId = 'dynsection-1';
 <g id="Node000017" class="node">
 <title>Node17</title>
 <g id="a_Node000017"><a xlink:href="sitkDivideRealImageFilter_8h.html" target="_top" xlink:title=" ">
-<polygon fill="#fff0f0" stroke="red" points="5964,-79.5 5812,-79.5 5812,-60.5 5964,-60.5 5964,-79.5"/>
-<text text-anchor="middle" x="5888" y="-67.5" font-family="Helvetica,sans-Serif" font-size="10.00">sitkDivideRealImageFilter.h</text>
+<polygon fill="#fff0f0" stroke="red" points="6012,-79.5 5860,-79.5 5860,-60.5 6012,-60.5 6012,-79.5"/>
+<text text-anchor="middle" x="5936" y="-67.5" font-family="Helvetica,sans-Serif" font-size="10.00">sitkDivideRealImageFilter.h</text>
 </a>
 </g>
 </g>
@@ -394,8 +394,8 @@ var sectionId = 'dynsection-1';
 <g id="edge15_Node000005_Node000017" class="edge">
 <title>Node5&#45;&gt;Node17</title>
 <g id="a_edge15_Node000005_Node000017"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M3555.17,-129.53C3945.89,-129.33 5356.72,-125.77 5803,-85 5816.26,-83.79 5830.57,-81.73 5843.6,-79.55"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="3555.02,-126.03 3545.02,-129.53 3555.02,-133.03 3555.02,-126.03"/>
+<path fill="none" stroke="#63b8ff" d="M3555.27,-129.57C3951.17,-129.56 5394.84,-126.58 5851,-85 5864.26,-83.79 5878.57,-81.73 5891.6,-79.56"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="3555.27,-126.07 3545.27,-129.57 3555.27,-133.07 3555.27,-126.07"/>
 </a>
 </g>
 </g>
@@ -403,8 +403,8 @@ var sectionId = 'dynsection-1';
 <g id="Node000018" class="node">
 <title>Node18</title>
 <g id="a_Node000018"><a xlink:href="sitkElastixImageFilterImpl_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="6136,-79.5 5982,-79.5 5982,-60.5 6136,-60.5 6136,-79.5"/>
-<text text-anchor="middle" x="6059" y="-67.5" font-family="Helvetica,sans-Serif" font-size="10.00">sitkElastixImageFilterImpl.h</text>
+<polygon fill="white" stroke="#666666" points="6184,-79.5 6030,-79.5 6030,-60.5 6184,-60.5 6184,-79.5"/>
+<text text-anchor="middle" x="6107" y="-67.5" font-family="Helvetica,sans-Serif" font-size="10.00">sitkElastixImageFilterImpl.h</text>
 </a>
 </g>
 </g>
@@ -412,8 +412,8 @@ var sectionId = 'dynsection-1';
 <g id="edge16_Node000005_Node000018" class="edge">
 <title>Node5&#45;&gt;Node18</title>
 <g id="a_edge16_Node000005_Node000018"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M3555.25,-129.65C3963.73,-129.98 5491.56,-128.21 5973,-85 5986.41,-83.8 6000.89,-81.74 6014.07,-79.56"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="3555.23,-126.16 3545.23,-129.65 3555.22,-133.16 3555.23,-126.16"/>
+<path fill="none" stroke="#63b8ff" d="M3555.43,-129.69C3969.07,-130.19 5529.69,-129.02 6021,-85 6034.41,-83.8 6048.89,-81.74 6062.08,-79.57"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="3555.29,-126.19 3545.29,-129.68 3555.28,-133.19 3555.29,-126.19"/>
 </a>
 </g>
 </g>
@@ -932,9 +932,9 @@ var sectionId = 'dynsection-1';
 <!-- Node47 -->
 <g id="Node000047" class="node">
 <title>Node47</title>
-<g id="a_Node000047"><a xlink:href="sitkXorImageFilter_8h.html" target="_top" xlink:title=" ">
-<polygon fill="#fff0f0" stroke="red" points="4735.5,-79.5 4620.5,-79.5 4620.5,-60.5 4735.5,-60.5 4735.5,-79.5"/>
-<text text-anchor="middle" x="4678" y="-67.5" font-family="Helvetica,sans-Serif" font-size="10.00">sitkXorImageFilter.h</text>
+<g id="a_Node000047"><a xlink:href="sitkWeightedAddImageFilter_8h.html" target="_top" xlink:title=" ">
+<polygon fill="#fff0f0" stroke="red" points="4783.5,-79.5 4620.5,-79.5 4620.5,-60.5 4783.5,-60.5 4783.5,-79.5"/>
+<text text-anchor="middle" x="4702" y="-67.5" font-family="Helvetica,sans-Serif" font-size="10.00">sitkWeightedAddImageFilter.h</text>
 </a>
 </g>
 </g>
@@ -942,8 +942,8 @@ var sectionId = 'dynsection-1';
 <g id="edge45_Node000005_Node000047" class="edge">
 <title>Node5&#45;&gt;Node47</title>
 <g id="a_edge45_Node000005_Node000047"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M3555.46,-127.78C3798.39,-123.31 4408.28,-109.9 4611,-85 4621.38,-83.73 4632.54,-81.67 4642.72,-79.53"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="3555.15,-124.28 3545.22,-127.97 3555.28,-131.28 3555.15,-124.28"/>
+<path fill="none" stroke="#63b8ff" d="M3555.64,-129.48C3757.34,-128.59 4222.31,-122.25 4611,-85 4624.84,-83.67 4639.79,-81.63 4653.49,-79.51"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="3555.34,-125.98 3545.36,-129.53 3555.37,-132.98 3555.34,-125.98"/>
 </a>
 </g>
 </g>
@@ -951,125 +951,125 @@ var sectionId = 'dynsection-1';
 <g id="edge11_Node000013_Node000002" class="edge">
 <title>Node13&#45;&gt;Node2</title>
 <g id="a_edge11_Node000013_Node000002"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M6214,-50.16C6214,-39.74 6214,-27.3 6214,-19.17"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="6210.5,-50.37 6214,-60.37 6217.5,-50.37 6210.5,-50.37"/>
+<path fill="none" stroke="#63b8ff" d="M6262,-50.16C6262,-39.74 6262,-27.3 6262,-19.17"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="6258.5,-50.37 6262,-60.37 6265.5,-50.37 6258.5,-50.37"/>
 </a>
 </g>
 </g>
-<!-- Node48&#45;&gt;Node2 -->
-<g id="edge47_Node000048_Node000002" class="edge">
-<title>Node48&#45;&gt;Node2</title>
-<g id="a_edge47_Node000048_Node000002"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M6346.47,-125.43C6409.44,-118.24 6508.52,-99.57 6471,-55 6443.41,-22.22 6316.16,-13.59 6251.68,-11.31"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="6345.88,-121.98 6336.32,-126.53 6346.63,-128.94 6345.88,-121.98"/>
+<!-- Node49&#45;&gt;Node2 -->
+<g id="edge47_Node000049_Node000002" class="edge">
+<title>Node49&#45;&gt;Node2</title>
+<g id="a_edge47_Node000049_Node000002"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M6394.47,-125.43C6457.44,-118.24 6556.52,-99.57 6519,-55 6491.41,-22.22 6364.16,-13.59 6299.68,-11.31"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="6393.88,-121.98 6384.32,-126.53 6394.63,-128.94 6393.88,-121.98"/>
 </a>
 </g>
 </g>
-<!-- Node48&#45;&gt;Node326 -->
-<g id="edge48_Node000048_Node000326" class="edge">
-<title>Node48&#45;&gt;Node326</title>
-<g id="a_edge48_Node000048_Node000326"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M6318.54,-114.85C6333.31,-103.77 6353.1,-88.93 6365.44,-79.67"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="6316.41,-112.07 6310.51,-120.87 6320.61,-117.67 6316.41,-112.07"/>
+<!-- Node49&#45;&gt;Node327 -->
+<g id="edge48_Node000049_Node000327" class="edge">
+<title>Node49&#45;&gt;Node327</title>
+<g id="a_edge48_Node000049_Node000327"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M6366.54,-114.85C6381.31,-103.77 6401.1,-88.93 6413.44,-79.67"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="6364.41,-112.07 6358.51,-120.87 6368.61,-117.67 6364.41,-112.07"/>
 </a>
 </g>
 </g>
-<!-- Node326&#45;&gt;Node2 -->
-<g id="edge49_Node000326_Node000002" class="edge">
-<title>Node326&#45;&gt;Node2</title>
-<g id="a_edge49_Node000326_Node000002"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M6343.63,-57.02C6312.12,-45.71 6265.63,-29.03 6237.73,-19.02"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="6342.7,-60.41 6353.3,-60.49 6345.07,-53.82 6342.7,-60.41"/>
+<!-- Node327&#45;&gt;Node2 -->
+<g id="edge49_Node000327_Node000002" class="edge">
+<title>Node327&#45;&gt;Node2</title>
+<g id="a_edge49_Node000327_Node000002"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M6391.63,-57.02C6360.12,-45.71 6313.63,-29.03 6285.73,-19.02"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="6390.7,-60.41 6401.3,-60.49 6393.07,-53.82 6390.7,-60.41"/>
 </a>
 </g>
 </g>
-<!-- Node349&#45;&gt;Node18 -->
-<g id="edge52_Node000349_Node000018" class="edge">
-<title>Node349&#45;&gt;Node18</title>
-<g id="a_edge52_Node000349_Node000018"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M6059,-110.66C6059,-100.24 6059,-87.8 6059,-79.67"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="6055.5,-110.87 6059,-120.87 6062.5,-110.87 6055.5,-110.87"/>
+<!-- Node350&#45;&gt;Node18 -->
+<g id="edge52_Node000350_Node000018" class="edge">
+<title>Node350&#45;&gt;Node18</title>
+<g id="a_edge52_Node000350_Node000018"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M6107,-110.66C6107,-100.24 6107,-87.8 6107,-79.67"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="6103.5,-110.87 6107,-120.87 6110.5,-110.87 6103.5,-110.87"/>
 </a>
 </g>
 </g>
-<!-- Node349&#45;&gt;Node326 -->
-<g id="edge53_Node000349_Node000326" class="edge">
-<title>Node349&#45;&gt;Node326</title>
-<g id="a_edge53_Node000349_Node000326"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M6115.14,-119.17C6176.47,-107.89 6273.57,-90.03 6330.7,-79.52"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="6114.44,-115.74 6105.24,-120.99 6115.71,-122.63 6114.44,-115.74"/>
+<!-- Node350&#45;&gt;Node327 -->
+<g id="edge53_Node000350_Node000327" class="edge">
+<title>Node350&#45;&gt;Node327</title>
+<g id="a_edge53_Node000350_Node000327"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M6163.14,-119.17C6224.47,-107.89 6321.57,-90.03 6378.7,-79.52"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="6162.44,-115.74 6153.24,-120.99 6163.71,-122.63 6162.44,-115.74"/>
 </a>
 </g>
 </g>
-<!-- Node350&#45;&gt;Node349 -->
-<g id="edge58_Node000350_Node000349" class="edge">
-<title>Node350&#45;&gt;Node349</title>
-<g id="a_edge58_Node000350_Node000349"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M6060.75,-228.19C6066.97,-218.93 6073.79,-206.92 6077,-195 6082.3,-175.3 6071.53,-152.3 6064.47,-140.11"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="6057.84,-226.25 6054.89,-236.43 6063.54,-230.31 6057.84,-226.25"/>
+<!-- Node351&#45;&gt;Node350 -->
+<g id="edge58_Node000351_Node000350" class="edge">
+<title>Node351&#45;&gt;Node350</title>
+<g id="a_edge58_Node000351_Node000350"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M6108.75,-228.19C6114.97,-218.93 6121.79,-206.92 6125,-195 6130.3,-175.3 6119.53,-152.3 6112.47,-140.11"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="6105.84,-226.25 6102.89,-236.43 6111.54,-230.31 6105.84,-226.25"/>
 </a>
 </g>
 </g>
-<!-- Node322 -->
-<g id="Node000322" class="node">
-<title>Node322</title>
-<g id="a_Node000322"><a xlink:href="sitkImageReaderBase_8h.html" target="_top" xlink:title=" ">
-<polygon fill="#fff0f0" stroke="red" points="6067.5,-195 5934.5,-195 5934.5,-176 6067.5,-176 6067.5,-195"/>
-<text text-anchor="middle" x="6001" y="-183" font-family="Helvetica,sans-Serif" font-size="10.00">sitkImageReaderBase.h</text>
+<!-- Node323 -->
+<g id="Node000323" class="node">
+<title>Node323</title>
+<g id="a_Node000323"><a xlink:href="sitkImageReaderBase_8h.html" target="_top" xlink:title=" ">
+<polygon fill="#fff0f0" stroke="red" points="6115.5,-195 5982.5,-195 5982.5,-176 6115.5,-176 6115.5,-195"/>
+<text text-anchor="middle" x="6049" y="-183" font-family="Helvetica,sans-Serif" font-size="10.00">sitkImageReaderBase.h</text>
 </a>
 </g>
 </g>
-<!-- Node350&#45;&gt;Node322 -->
-<g id="edge57_Node000350_Node000322" class="edge">
-<title>Node350&#45;&gt;Node322</title>
-<g id="a_edge57_Node000350_Node000322"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M6034.7,-228.45C6026,-217.62 6014.99,-203.91 6007.96,-195.17"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="6032.07,-230.76 6041.06,-236.37 6037.53,-226.38 6032.07,-230.76"/>
+<!-- Node351&#45;&gt;Node323 -->
+<g id="edge57_Node000351_Node000323" class="edge">
+<title>Node351&#45;&gt;Node323</title>
+<g id="a_edge57_Node000351_Node000323"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M6082.7,-228.45C6074,-217.62 6062.99,-203.91 6055.96,-195.17"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="6080.07,-230.76 6089.06,-236.37 6085.53,-226.38 6080.07,-230.76"/>
 </a>
 </g>
 </g>
-<!-- Node351 -->
-<g id="Node000351" class="node">
-<title>Node351</title>
-<g id="a_Node000351"><a xlink:href="sitkPixelIDTokens_8h.html" target="_top" xlink:title=" ">
-<polygon fill="#fff0f0" stroke="red" points="6313,-195 6203,-195 6203,-176 6313,-176 6313,-195"/>
-<text text-anchor="middle" x="6258" y="-183" font-family="Helvetica,sans-Serif" font-size="10.00">sitkPixelIDTokens.h</text>
+<!-- Node352 -->
+<g id="Node000352" class="node">
+<title>Node352</title>
+<g id="a_Node000352"><a xlink:href="sitkPixelIDTokens_8h.html" target="_top" xlink:title=" ">
+<polygon fill="#fff0f0" stroke="red" points="6361,-195 6251,-195 6251,-176 6361,-176 6361,-195"/>
+<text text-anchor="middle" x="6306" y="-183" font-family="Helvetica,sans-Serif" font-size="10.00">sitkPixelIDTokens.h</text>
 </a>
 </g>
 </g>
-<!-- Node350&#45;&gt;Node351 -->
-<g id="edge59_Node000350_Node000351" class="edge">
-<title>Node350&#45;&gt;Node351</title>
-<g id="a_edge59_Node000350_Node000351"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M6088.38,-233.75C6128.99,-222.44 6190.71,-205.25 6227.43,-195.02"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="6087.23,-230.44 6078.54,-236.49 6089.11,-237.18 6087.23,-230.44"/>
+<!-- Node351&#45;&gt;Node352 -->
+<g id="edge59_Node000351_Node000352" class="edge">
+<title>Node351&#45;&gt;Node352</title>
+<g id="a_edge59_Node000351_Node000352"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M6136.38,-233.75C6176.99,-222.44 6238.71,-205.25 6275.43,-195.02"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="6135.23,-230.44 6126.54,-236.49 6137.11,-237.18 6135.23,-230.44"/>
 </a>
 </g>
 </g>
-<!-- Node351&#45;&gt;Node13 -->
-<g id="edge60_Node000351_Node000013" class="edge">
-<title>Node351&#45;&gt;Node13</title>
-<g id="a_edge60_Node000351_Node000013"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M6250.95,-166.32C6241.34,-141.52 6224.48,-98.04 6217.35,-79.63"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="6247.81,-167.91 6254.69,-175.97 6254.34,-165.38 6247.81,-167.91"/>
+<!-- Node352&#45;&gt;Node13 -->
+<g id="edge60_Node000352_Node000013" class="edge">
+<title>Node352&#45;&gt;Node13</title>
+<g id="a_edge60_Node000352_Node000013"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M6298.95,-166.32C6289.34,-141.52 6272.48,-98.04 6265.35,-79.63"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="6295.81,-167.91 6302.69,-175.97 6302.34,-165.38 6295.81,-167.91"/>
 </a>
 </g>
 </g>
-<!-- Node351&#45;&gt;Node48 -->
-<g id="edge61_Node000351_Node000048" class="edge">
-<title>Node351&#45;&gt;Node48</title>
-<g id="a_edge61_Node000351_Node000048"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M6271.02,-167.67C6278.12,-158.5 6286.6,-147.52 6292.36,-140.09"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="6268.12,-165.7 6264.77,-175.75 6273.66,-169.98 6268.12,-165.7"/>
+<!-- Node352&#45;&gt;Node49 -->
+<g id="edge61_Node000352_Node000049" class="edge">
+<title>Node352&#45;&gt;Node49</title>
+<g id="a_edge61_Node000352_Node000049"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M6319.02,-167.67C6326.12,-158.5 6334.6,-147.52 6340.36,-140.09"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="6316.12,-165.7 6312.77,-175.75 6321.66,-169.98 6316.12,-165.7"/>
 </a>
 </g>
 </g>
-<!-- Node351&#45;&gt;Node326 -->
-<g id="edge62_Node000351_Node000326" class="edge">
-<title>Node351&#45;&gt;Node326</title>
-<g id="a_edge62_Node000351_Node000326"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M6294.91,-172.05C6311.87,-164.83 6331.23,-154.31 6345,-140 6362.03,-122.3 6371.21,-93.9 6374.95,-79.69"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="6293.24,-168.94 6285.26,-175.91 6295.84,-175.44 6293.24,-168.94"/>
+<!-- Node352&#45;&gt;Node327 -->
+<g id="edge62_Node000352_Node000327" class="edge">
+<title>Node352&#45;&gt;Node327</title>
+<g id="a_edge62_Node000352_Node000327"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M6342.91,-172.05C6359.87,-164.83 6379.23,-154.31 6393,-140 6410.03,-122.3 6419.21,-93.9 6422.95,-79.69"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="6341.24,-168.94 6333.26,-175.91 6343.84,-175.44 6341.24,-168.94"/>
 </a>
 </g>
 </g>

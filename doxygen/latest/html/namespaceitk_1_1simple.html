@@ -1172,6 +1172,9 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classitk_1_1simple_1_1WarpImageFilter.html">WarpImageFilter</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Warps an image using an input displacement field.  <a href="classitk_1_1simple_1_1WarpImageFilter.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classitk_1_1simple_1_1WeightedAddImageFilter.html">WeightedAddImageFilter</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes a weighted sum of two images pixel-wise.  <a href="classitk_1_1simple_1_1WeightedAddImageFilter.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classitk_1_1simple_1_1WhiteTopHatImageFilter.html">WhiteTopHatImageFilter</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">White top hat extracts local maxima that are larger than the structuring element.  <a href="classitk_1_1simple_1_1WhiteTopHatImageFilter.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -1687,6 +1690,12 @@ Functions</h2></td></tr>
 <tr class="memitem:ab497ae7f567890fe8fc7f0f7180ad4a2"><td class="memTemplItemLeft" align="right" valign="top">void <a class="el" href="sitkCommon_8h.html#a7306f868468a6850e24ebf74ecf832ab">SITKCommon_HIDDEN</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#ab497ae7f567890fe8fc7f0f7180ad4a2">Unused</a> (const T &amp;)</td></tr>
 <tr class="memdesc:ab497ae7f567890fe8fc7f0f7180ad4a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">A function which does nothing.  <br /></td></tr>
 <tr class="separator:ab497ae7f567890fe8fc7f0f7180ad4a2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1f256083569e73df106624dc1fc249e9" id="r_a1f256083569e73df106624dc1fc249e9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classitk_1_1simple_1_1Image.html">Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1f256083569e73df106624dc1fc249e9">WeightedAdd</a> (const <a class="el" href="classitk_1_1simple_1_1Image.html">Image</a> &amp;image1, double constant, double alpha=0.5)</td></tr>
+<tr class="separator:a1f256083569e73df106624dc1fc249e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab23785177a0914a08fe5cc6853e09ffe" id="r_ab23785177a0914a08fe5cc6853e09ffe"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classitk_1_1simple_1_1Image.html">Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab23785177a0914a08fe5cc6853e09ffe">WeightedAdd</a> (double constant, const <a class="el" href="classitk_1_1simple_1_1Image.html">Image</a> &amp;image2, double alpha=0.5)</td></tr>
+<tr class="separator:ab23785177a0914a08fe5cc6853e09ffe"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa88fed0a5fe67fc3fcdd95e166f1ff10" id="r_aa88fed0a5fe67fc3fcdd95e166f1ff10"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classitk_1_1simple_1_1Image.html">Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa88fed0a5fe67fc3fcdd95e166f1ff10">WeightedAdd</a> (<a class="el" href="classitk_1_1simple_1_1Image.html">Image</a> &amp;&amp;image1, double constant, double alpha=0.5)</td></tr>
+<tr class="separator:aa88fed0a5fe67fc3fcdd95e166f1ff10"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aeb82b9d2fae37927cf09d45391070847" id="r_aeb82b9d2fae37927cf09d45391070847"><td class="memItemLeft" align="right" valign="top"><a class="el" href="sitkIO_8h.html#aef9ccf1c7e28e86fbc79f1a7cd0fd0d5">SITKIO_EXPORT</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeb82b9d2fae37927cf09d45391070847">WriteImage</a> (const <a class="el" href="classitk_1_1simple_1_1Image.html">Image</a> &amp;image, const <a class="el" href="#a291cee3a62184bbfa1beffb4fdeceb49">PathType</a> &amp;fileName, bool useCompression=false, int compressionLevel=-1)</td></tr>
 <tr class="memdesc:aeb82b9d2fae37927cf09d45391070847"><td class="mdescLeft">&#160;</td><td class="mdescRight">WriteImage is a procedural interface to the <a class="el" href="classitk_1_1simple_1_1ImageFileWriter.html" title="Write out a SimpleITK image to the specified file location.">ImageFileWriter</a>. class which is convenient for many image writing tasks.  <br /></td></tr>
 <tr class="separator:aeb82b9d2fae37927cf09d45391070847"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -3473,6 +3482,13 @@ Functions</h2></td></tr>
 <tr class="memitem:ab75cd57eb1698506c4e8abca00316f41" id="r_ab75cd57eb1698506c4e8abca00316f41"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classitk_1_1simple_1_1Image.html">Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab75cd57eb1698506c4e8abca00316f41">Warp</a> (const <a class="el" href="classitk_1_1simple_1_1Image.html">Image</a> &amp;image, const <a class="el" href="classitk_1_1simple_1_1Image.html">Image</a> &amp;displacementField, <a class="el" href="#a7cb1ef8bd02c669c02ea2f9f5aa374e5">InterpolatorEnum</a> interpolator=<a class="el" href="#a7cb1ef8bd02c669c02ea2f9f5aa374e5ab1d3c20fe43968ed72c71ae2a59d860a">itk::simple::sitkLinear</a>, std::vector&lt; uint32_t &gt; outputSize=std::vector&lt; uint32_t &gt;(3, 0), std::vector&lt; double &gt; outputOrigin=std::vector&lt; double &gt;(3, 0.0), std::vector&lt; double &gt; outputSpacing=std::vector&lt; double &gt;(3, 1.0), std::vector&lt; double &gt; outputDirection=std::vector&lt; double &gt;(), double edgePaddingValue=0.0)</td></tr>
 <tr class="memdesc:ab75cd57eb1698506c4e8abca00316f41"><td class="mdescLeft">&#160;</td><td class="mdescRight">Warps an image using an input displacement field.  <br /></td></tr>
 <tr class="separator:ab75cd57eb1698506c4e8abca00316f41"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr><td colspan="2"><div class="groupHeader"></div></td></tr>
+<tr class="memitem:a1cdc2e07313702bdaa75711d73041e06" id="r_a1cdc2e07313702bdaa75711d73041e06"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classitk_1_1simple_1_1Image.html">Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1cdc2e07313702bdaa75711d73041e06">WeightedAdd</a> (<a class="el" href="classitk_1_1simple_1_1Image.html">Image</a> &amp;&amp;image1, const <a class="el" href="classitk_1_1simple_1_1Image.html">Image</a> &amp;image2, double alpha=0.5)</td></tr>
+<tr class="memdesc:a1cdc2e07313702bdaa75711d73041e06"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes a weighted sum of two images pixel-wise.  <br /></td></tr>
+<tr class="separator:a1cdc2e07313702bdaa75711d73041e06"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1e266f966f409f439493eacdf682d4ed" id="r_a1e266f966f409f439493eacdf682d4ed"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classitk_1_1simple_1_1Image.html">Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1e266f966f409f439493eacdf682d4ed">WeightedAdd</a> (const <a class="el" href="classitk_1_1simple_1_1Image.html">Image</a> &amp;image1, const <a class="el" href="classitk_1_1simple_1_1Image.html">Image</a> &amp;image2, double alpha=0.5)</td></tr>
+<tr class="memdesc:a1e266f966f409f439493eacdf682d4ed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes a weighted sum of two images pixel-wise.  <br /></td></tr>
+<tr class="separator:a1e266f966f409f439493eacdf682d4ed"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr><td colspan="2"><div class="groupHeader"></div></td></tr>
 <tr class="memitem:a146f51593807b3f050eb62d0ce557d5c" id="r_a146f51593807b3f050eb62d0ce557d5c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classitk_1_1simple_1_1Image.html">Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a146f51593807b3f050eb62d0ce557d5c">WhiteTopHat</a> (const <a class="el" href="classitk_1_1simple_1_1Image.html">Image</a> &amp;image1, std::vector&lt; unsigned int &gt; kernelRadius=std::vector&lt; uint32_t &gt;(3, 1), <a class="el" href="#a38998f2c7b469b1ad8e337a0c6c0697b">KernelEnum</a> kernelType=<a class="el" href="#a38998f2c7b469b1ad8e337a0c6c0697ba7951c7f81812d95d162e114e8b2265f7">itk::simple::sitkBall</a>, bool safeBorder=true)</td></tr>
 <tr class="memdesc:a146f51593807b3f050eb62d0ce557d5c"><td class="mdescLeft">&#160;</td><td class="mdescRight">White top hat extracts local maxima that are larger than the structuring element.  <br /></td></tr>
@@ -25908,6 +25924,154 @@ template&lt;typename T&gt; </div>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="classitk_1_1simple_1_1WarpImageFilter.html" title="Warps an image using an input displacement field.">itk::simple::WarpImageFilter</a> for the object oriented interface </dd></dl>
 
 <p class="reference">References <a class="el" href="sitkBasicFilters_8h_source.html#l00052">SITKBasicFilters_EXPORT</a>, and <a class="el" href="sitkInterpolator_8h_source.html#l00038">sitkLinear</a>.</p>
+
+</div>
+</div>
+<a id="a1e266f966f409f439493eacdf682d4ed" name="a1e266f966f409f439493eacdf682d4ed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1e266f966f409f439493eacdf682d4ed">&#9670;&#160;</a></span>WeightedAdd() <span class="overload">[1/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classitk_1_1simple_1_1Image.html">Image</a> itk::simple::WeightedAdd </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classitk_1_1simple_1_1Image.html">Image</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>image1</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classitk_1_1simple_1_1Image.html">Image</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>image2</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>alpha</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0.5</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Computes a weighted sum of two images pixel-wise. </p>
+<p>This function directly calls the execute method of <a class="el" href="classitk_1_1simple_1_1WeightedAddImageFilter.html" title="Computes a weighted sum of two images pixel-wise.">WeightedAddImageFilter</a> in order to support a procedural API</p>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="classitk_1_1simple_1_1WeightedAddImageFilter.html" title="Computes a weighted sum of two images pixel-wise.">itk::simple::WeightedAddImageFilter</a> for the object oriented interface </dd></dl>
+
+<p class="reference">References <a class="el" href="sitkBasicFilters_8h_source.html#l00052">SITKBasicFilters_EXPORT</a>.</p>
+
+</div>
+</div>
+<a id="a1f256083569e73df106624dc1fc249e9" name="a1f256083569e73df106624dc1fc249e9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1f256083569e73df106624dc1fc249e9">&#9670;&#160;</a></span>WeightedAdd() <span class="overload">[2/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classitk_1_1simple_1_1Image.html">Image</a> itk::simple::WeightedAdd </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classitk_1_1simple_1_1Image.html">Image</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>image1</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>constant</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>alpha</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0.5</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="sitkBasicFilters_8h_source.html#l00052">SITKBasicFilters_EXPORT</a>.</p>
+
+</div>
+</div>
+<a id="ab23785177a0914a08fe5cc6853e09ffe" name="ab23785177a0914a08fe5cc6853e09ffe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab23785177a0914a08fe5cc6853e09ffe">&#9670;&#160;</a></span>WeightedAdd() <span class="overload">[3/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classitk_1_1simple_1_1Image.html">Image</a> itk::simple::WeightedAdd </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>constant</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classitk_1_1simple_1_1Image.html">Image</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>image2</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>alpha</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0.5</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="sitkBasicFilters_8h_source.html#l00052">SITKBasicFilters_EXPORT</a>.</p>
+
+</div>
+</div>
+<a id="a1cdc2e07313702bdaa75711d73041e06" name="a1cdc2e07313702bdaa75711d73041e06"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1cdc2e07313702bdaa75711d73041e06">&#9670;&#160;</a></span>WeightedAdd() <span class="overload">[4/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classitk_1_1simple_1_1Image.html">Image</a> itk::simple::WeightedAdd </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classitk_1_1simple_1_1Image.html">Image</a> &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>image1</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classitk_1_1simple_1_1Image.html">Image</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>image2</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>alpha</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0.5</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Computes a weighted sum of two images pixel-wise. </p>
+<p>This function directly calls the execute method of <a class="el" href="classitk_1_1simple_1_1WeightedAddImageFilter.html" title="Computes a weighted sum of two images pixel-wise.">WeightedAddImageFilter</a> in order to support a procedural API</p>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="classitk_1_1simple_1_1WeightedAddImageFilter.html" title="Computes a weighted sum of two images pixel-wise.">itk::simple::WeightedAddImageFilter</a> for the object oriented interface </dd></dl>
+
+<p class="reference">References <a class="el" href="sitkBasicFilters_8h_source.html#l00052">SITKBasicFilters_EXPORT</a>.</p>
+
+</div>
+</div>
+<a id="aa88fed0a5fe67fc3fcdd95e166f1ff10" name="aa88fed0a5fe67fc3fcdd95e166f1ff10"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa88fed0a5fe67fc3fcdd95e166f1ff10">&#9670;&#160;</a></span>WeightedAdd() <span class="overload">[5/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classitk_1_1simple_1_1Image.html">Image</a> itk::simple::WeightedAdd </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classitk_1_1simple_1_1Image.html">Image</a> &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>image1</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>constant</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>alpha</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0.5</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">References <a class="el" href="sitkBasicFilters_8h_source.html#l00052">SITKBasicFilters_EXPORT</a>.</p>
 
 </div>
 </div>
