@@ -111,7 +111,7 @@ $(function(){ initResizable(false); });
 <p>This <a class="el" href="classitk_1_1simple_1_1Image.html" title="The Image class for SimpleITK.">Image</a> class can represent 2D, 3D, and 4D images. The pixel types may be a scalar, a multi-component vector or a run-length-encoded (RLE) "label". The dimension, pixel type and size is specified at construction.</p>
 <p>A fundamental concept of ITK images is that they occupy physical space where the image is defined by an origin, spacing, and direction cosine matrix. The attributes are taken into consideration when doing most operations on an image. A meta-data dictionary is also associated with the image, which may contain additional fields from reading but these attributes are not propagated by image filters.</p>
 <p>The SimpleITK <a class="el" href="classitk_1_1simple_1_1Image.html" title="The Image class for SimpleITK.">Image</a> provides a single facade interface to several ITK image types. Internally, the SimpleITK <a class="el" href="classitk_1_1simple_1_1Image.html" title="The Image class for SimpleITK.">Image</a> maintains a pointer to the ITK image class, and performs reference counting and lazy copying. This means that deep copying of an image including it's buffer is delayed until the image is modified. This removes the need to use pointers to SimpleITK <a class="el" href="classitk_1_1simple_1_1Image.html" title="The Image class for SimpleITK.">Image</a> class, as copying and returning by value do not unnecessarily duplicate the data.</p>
-<dl class="section see"><dt>See also</dt><dd><a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1Image.html">itk::Image</a> <a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1VectorImage.html">itk::VectorImage</a> <a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1LabelMap.html">itk::LabelMap</a> <a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1ImageBase.html">itk::ImageBase</a> </dd></dl>
+<dl class="section see"><dt>See also</dt><dd><a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1Image.html">itk::Image</a> <a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1VectorImage.html">itk::VectorImage</a> <a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1LabelMap.html">itk::LabelMap</a> <a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1ImageBase.html">itk::ImageBase</a> </dd></dl>
 <dl class="section examples"><dt>Examples</dt><dd><a class="el" href="BufferImportExport_8cxx-example.html#_a5">BufferImportExport.cxx</a>, <a class="el" href="CppCMake_2Source_2sitk_example_8cxx-example.html#_a0">CppCMake/Source/sitk_example.cxx</a>, <a class="el" href="CppInPlace_2CppInPlace_8cxx-example.html#_a0">CppInPlace/CppInPlace.cxx</a>, <a class="el" href="DemonsRegistration1_2DemonsRegistration1_8cxx-example.html#_a3">DemonsRegistration1/DemonsRegistration1.cxx</a>, <a class="el" href="DemonsRegistration2_2DemonsRegistration2_8cs-example.html#_a5">DemonsRegistration2/DemonsRegistration2.cs</a>, <a class="el" href="DemonsRegistration2_2DemonsRegistration2_8cxx-example.html#_a3">DemonsRegistration2/DemonsRegistration2.cxx</a>, <a class="el" href="DicomSeriesFromArray_2DicomSeriesFromArray_8cs-example.html#_a1">DicomSeriesFromArray/DicomSeriesFromArray.cs</a>, <a class="el" href="DicomSeriesFromArray_2DicomSeriesFromArray_8cxx-example.html#_a1">DicomSeriesFromArray/DicomSeriesFromArray.cxx</a>, <a class="el" href="DicomSeriesReadModifyWrite_2DicomSeriesReadModifySeriesWrite_8cs-example.html#_a6">DicomSeriesReadModifyWrite/DicomSeriesReadModifySeriesWrite.cs</a>, <a class="el" href="DicomSeriesReadModifyWrite_2DicomSeriesReadModifySeriesWrite_8cxx-example.html#_a6">DicomSeriesReadModifyWrite/DicomSeriesReadModifySeriesWrite.cxx</a>, <a class="el" href="DicomSeriesReader_2DicomSeriesReader_8cs-example.html#_a3">DicomSeriesReader/DicomSeriesReader.cs</a>, <a class="el" href="DicomSeriesReader_2DicomSeriesReader_8cxx-example.html#_a3">DicomSeriesReader/DicomSeriesReader.cxx</a>, <a class="el" href="Elastix_2ParameterMaps_2ParameterMaps_8cs-example.html#_a0">Elastix/ParameterMaps/ParameterMaps.cs</a>, <a class="el" href="Elastix_2ParameterMaps_2ParameterMaps_8cxx-example.html#_a0">Elastix/ParameterMaps/ParameterMaps.cxx</a>, <a class="el" href="FastMarchingSegmentation_2FastMarchingSegmentation_8cxx-example.html#_a0">FastMarchingSegmentation/FastMarchingSegmentation.cxx</a>, <a class="el" href="FilterProgressReporting_2FilterProgressReporting_8cs-example.html#_a6">FilterProgressReporting/FilterProgressReporting.cs</a>, <a class="el" href="FilterProgressReporting_2FilterProgressReporting_8cxx-example.html#_a5">FilterProgressReporting/FilterProgressReporting.cxx</a>, <a class="el" href="HelloWorld_2HelloWorld_8cs-example.html#_a0">HelloWorld/HelloWorld.cs</a>, <a class="el" href="HelloWorld_2HelloWorld_8cxx-example.html#_a0">HelloWorld/HelloWorld.cxx</a>, <a class="el" href="ITKIntegration_2ITKIntegration_8cxx-example.html#_a2">ITKIntegration/ITKIntegration.cxx</a>, <a class="el" href="ImageGridManipulation_2ImageGridManipulation_8cs-example.html#_a0">ImageGridManipulation/ImageGridManipulation.cs</a>, <a class="el" href="ImageGridManipulation_2ImageGridManipulation_8cxx-example.html#_a0">ImageGridManipulation/ImageGridManipulation.cxx</a>, <a class="el" href="ImageIOSelection_2ImageIOSelection_8cs-example.html#_a5">ImageIOSelection/ImageIOSelection.cs</a>, <a class="el" href="ImageIOSelection_2ImageIOSelection_8cxx-example.html#_a5">ImageIOSelection/ImageIOSelection.cxx</a>, <a class="el" href="ImageRegistrationMethod1_2ImageRegistrationMethod1_8cs-example.html#_a8">ImageRegistrationMethod1/ImageRegistrationMethod1.cs</a>, <a class="el" href="ImageRegistrationMethod1_2ImageRegistrationMethod1_8cxx-example.html#_a3">ImageRegistrationMethod1/ImageRegistrationMethod1.cxx</a>, <a class="el" href="ImageRegistrationMethod2_2ImageRegistrationMethod2_8cs-example.html#_a8">ImageRegistrationMethod2/ImageRegistrationMethod2.cs</a>, <a class="el" href="ImageRegistrationMethod2_2ImageRegistrationMethod2_8cxx-example.html#_a3">ImageRegistrationMethod2/ImageRegistrationMethod2.cxx</a>, <a class="el" href="ImageRegistrationMethod3_2ImageRegistrationMethod3_8cs-example.html#_a23">ImageRegistrationMethod3/ImageRegistrationMethod3.cs</a>, <a class="el" href="ImageRegistrationMethod3_2ImageRegistrationMethod3_8cxx-example.html#_a3">ImageRegistrationMethod3/ImageRegistrationMethod3.cxx</a>, <a class="el" href="ImageRegistrationMethod4_2ImageRegistrationMethod4_8cs-example.html#_a5">ImageRegistrationMethod4/ImageRegistrationMethod4.cs</a>, <a class="el" href="ImageRegistrationMethod4_2ImageRegistrationMethod4_8cxx-example.html#_a3">ImageRegistrationMethod4/ImageRegistrationMethod4.cxx</a>, <a class="el" href="ImageRegistrationMethodBSpline1_2ImageRegistrationMethodBSpline1_8cs-example.html#_a4">ImageRegistrationMethodBSpline1/ImageRegistrationMethodBSpline1.cs</a>, <a class="el" href="ImageRegistrationMethodBSpline1_2ImageRegistrationMethodBSpline1_8cxx-example.html#_a3">ImageRegistrationMethodBSpline1/ImageRegistrationMethodBSpline1.cxx</a>, <a class="el" href="ImageRegistrationMethodBSpline2_2ImageRegistrationMethodBSpline2_8cs-example.html#_a5">ImageRegistrationMethodBSpline2/ImageRegistrationMethodBSpline2.cs</a>, <a class="el" href="ImageRegistrationMethodBSpline2_2ImageRegistrationMethodBSpline2_8cxx-example.html#_a1">ImageRegistrationMethodBSpline2/ImageRegistrationMethodBSpline2.cxx</a>, <a class="el" href="ImageRegistrationMethodBSpline3_2ImageRegistrationMethodBSpline3_8cs-example.html#_a8">ImageRegistrationMethodBSpline3/ImageRegistrationMethodBSpline3.cs</a>, <a class="el" href="ImageRegistrationMethodBSpline3_2ImageRegistrationMethodBSpline3_8cxx-example.html#_a4">ImageRegistrationMethodBSpline3/ImageRegistrationMethodBSpline3.cxx</a>, <a class="el" href="ImageRegistrationMethodDisplacement1_2ImageRegistrationMethodDisplacement1_8cs-example.html#_a9">ImageRegistrationMethodDisplacement1/ImageRegistrationMethodDisplacement1.cs</a>, <a class="el" href="ImageRegistrationMethodDisplacement1_2ImageRegistrationMethodDisplacement1_8cxx-example.html#_a3">ImageRegistrationMethodDisplacement1/ImageRegistrationMethodDisplacement1.cxx</a>, <a class="el" href="ImageRegistrationMethodExhaustive_2ImageRegistrationMethodExhaustive_8cs-example.html#_a6">ImageRegistrationMethodExhaustive/ImageRegistrationMethodExhaustive.cs</a>, <a class="el" href="ImageRegistrationMethodExhaustive_2ImageRegistrationMethodExhaustive_8cxx-example.html#_a3">ImageRegistrationMethodExhaustive/ImageRegistrationMethodExhaustive.cxx</a>, <a class="el" href="ImageRegistrationOptimizerWeights_2ImageRegistrationOptimizerWeights_8cs-example.html#_a0">ImageRegistrationOptimizerWeights/ImageRegistrationOptimizerWeights.cs</a>, <a class="el" href="ImageRegistrationOptimizerWeights_2ImageRegistrationOptimizerWeights_8cxx-example.html#_a0">ImageRegistrationOptimizerWeights/ImageRegistrationOptimizerWeights.cxx</a>, <a class="el" href="LandmarkRegistration_2LandmarkRegistration_8cs-example.html#_a0">LandmarkRegistration/LandmarkRegistration.cs</a>, <a class="el" href="LandmarkRegistration_2LandmarkRegistration_8cxx-example.html#_a0">LandmarkRegistration/LandmarkRegistration.cxx</a>, <a class="el" href="N4BiasFieldCorrection_2N4BiasFieldCorrection_8cs-example.html#_a0">N4BiasFieldCorrection/N4BiasFieldCorrection.cs</a>, <a class="el" href="N4BiasFieldCorrection_2N4BiasFieldCorrection_8cxx-example.html#_a0">N4BiasFieldCorrection/N4BiasFieldCorrection.cxx</a>, <a class="el" href="Segmentation_2ConnectedThresholdImageFilter_8cxx-example.html#_a2">Segmentation/ConnectedThresholdImageFilter.cxx</a>, <a class="el" href="Segmentation_2NeighborhoodConnectedImageFilter_8cxx-example.html#_a2">Segmentation/NeighborhoodConnectedImageFilter.cxx</a>, <a class="el" href="SimpleGaussian_2SimpleGaussian_8cs-example.html#_a2">SimpleGaussian/SimpleGaussian.cs</a>, <a class="el" href="SimpleGaussian_2SimpleGaussian_8cxx-example.html#_a2">SimpleGaussian/SimpleGaussian.cxx</a>, <a class="el" href="SimpleGaussianFunctional_8cxx-example.html#_a0">SimpleGaussianFunctional.cxx</a>, <a class="el" href="SimpleIO_2SimpleIO_8cs-example.html#_a3">SimpleIO/SimpleIO.cs</a>, <a class="el" href="SimpleIO_2SimpleIO_8cxx-example.html#_a3">SimpleIO/SimpleIO.cxx</a>, and <a class="el" href="SliceBySliceDecorator_2SliceBySliceDecorator_8cxx-example.html#_a0">SliceBySliceDecorator/SliceBySliceDecorator.cxx</a>.</dd>
 </dl>
 
@@ -227,7 +227,7 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:affc77be35235acbc1b67e60e7670194c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr><td colspan="2"><div class="groupHeader"></div></td></tr>
 <tr class="memitem:a1b10a5a2f14a9bec516ff47bcba96761" id="r_a1b10a5a2f14a9bec516ff47bcba96761"><td class="memTemplParams" colspan="2">template&lt;typename TImageType&gt; </td></tr>
-<tr class="memitem:a1b10a5a2f14a9bec516ff47bcba96761"><td class="memTemplItemLeft" align="right" valign="top">&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#a1b10a5a2f14a9bec516ff47bcba96761">Image</a> (<a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1SmartPointer.html">itk::SmartPointer</a>&lt; TImageType &gt; image)</td></tr>
+<tr class="memitem:a1b10a5a2f14a9bec516ff47bcba96761"><td class="memTemplItemLeft" align="right" valign="top">&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#a1b10a5a2f14a9bec516ff47bcba96761">Image</a> (<a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1SmartPointer.html">itk::SmartPointer</a>&lt; TImageType &gt; image)</td></tr>
 <tr class="memdesc:a1b10a5a2f14a9bec516ff47bcba96761"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct an SimpleITK <a class="el" href="classitk_1_1simple_1_1Image.html" title="The Image class for SimpleITK.">Image</a> from an pointer to an ITK image.  <br /></td></tr>
 <tr class="separator:a1b10a5a2f14a9bec516ff47bcba96761"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a135e55d13e3baf01d3cd906d40558605" id="r_a135e55d13e3baf01d3cd906d40558605"><td class="memTemplParams" colspan="2">template&lt;typename TImageType&gt; </td></tr>
@@ -235,9 +235,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a135e55d13e3baf01d3cd906d40558605"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct an SimpleITK <a class="el" href="classitk_1_1simple_1_1Image.html" title="The Image class for SimpleITK.">Image</a> from an pointer to an ITK image.  <br /></td></tr>
 <tr class="separator:a135e55d13e3baf01d3cd906d40558605"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr><td colspan="2"><div class="groupHeader"></div></td></tr>
-<tr class="memitem:a600c5cd0fe2345b2d0a2e09997dfa1d6" id="r_a600c5cd0fe2345b2d0a2e09997dfa1d6"><td class="memItemLeft" align="right" valign="top"><a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1DataObject.html">itk::DataObject</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a600c5cd0fe2345b2d0a2e09997dfa1d6">GetITKBase</a> ()</td></tr>
+<tr class="memitem:a600c5cd0fe2345b2d0a2e09997dfa1d6" id="r_a600c5cd0fe2345b2d0a2e09997dfa1d6"><td class="memItemLeft" align="right" valign="top"><a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1DataObject.html">itk::DataObject</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a600c5cd0fe2345b2d0a2e09997dfa1d6">GetITKBase</a> ()</td></tr>
 <tr class="separator:a600c5cd0fe2345b2d0a2e09997dfa1d6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a590b6dd151816ef8a4b549e95ed1bf57" id="r_a590b6dd151816ef8a4b549e95ed1bf57"><td class="memItemLeft" align="right" valign="top">const <a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1DataObject.html">itk::DataObject</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a590b6dd151816ef8a4b549e95ed1bf57">GetITKBase</a> () const</td></tr>
+<tr class="memitem:a590b6dd151816ef8a4b549e95ed1bf57" id="r_a590b6dd151816ef8a4b549e95ed1bf57"><td class="memItemLeft" align="right" valign="top">const <a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1DataObject.html">itk::DataObject</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a590b6dd151816ef8a4b549e95ed1bf57">GetITKBase</a> () const</td></tr>
 <tr class="separator:a590b6dd151816ef8a4b549e95ed1bf57"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr><td colspan="2"><div class="groupHeader"></div></td></tr>
 <tr class="memitem:a622920d3325ee831eba2ddad89d7eb3d" id="r_a622920d3325ee831eba2ddad89d7eb3d"><td class="memItemLeft" align="right" valign="top">std::vector&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a622920d3325ee831eba2ddad89d7eb3d">GetOrigin</a> () const</td></tr>
@@ -488,11 +488,11 @@ Protected Member Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
 <tr class="memitem:a055bac850034fb5c2ce892381318627f" id="r_a055bac850034fb5c2ce892381318627f"><td class="memTemplParams" colspan="2">template&lt;typename TImageType&gt; </td></tr>
-<tr class="memitem:a055bac850034fb5c2ce892381318627f"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classitk_1_1simple_1_1PimpleImageBase.html">PimpleImageBase</a> *&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#a055bac850034fb5c2ce892381318627f">DispatchedInternalInitialization</a> (<a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1DataObject.html">itk::DataObject</a> *image)</td></tr>
+<tr class="memitem:a055bac850034fb5c2ce892381318627f"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classitk_1_1simple_1_1PimpleImageBase.html">PimpleImageBase</a> *&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#a055bac850034fb5c2ce892381318627f">DispatchedInternalInitialization</a> (<a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1DataObject.html">itk::DataObject</a> *image)</td></tr>
 <tr class="separator:a055bac850034fb5c2ce892381318627f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a132d8e75efaac108242665c48150f343" id="r_a132d8e75efaac108242665c48150f343"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a132d8e75efaac108242665c48150f343">Image</a> (std::unique_ptr&lt; <a class="el" href="classitk_1_1simple_1_1PimpleImageBase.html">PimpleImageBase</a> &gt; pimpleImage)</td></tr>
 <tr class="separator:a132d8e75efaac108242665c48150f343"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8b1318ae056ca7ccda06025b2c775db4" id="r_a8b1318ae056ca7ccda06025b2c775db4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8b1318ae056ca7ccda06025b2c775db4">InternalInitialization</a> (<a class="el" href="namespaceitk_1_1simple.html#aaf027344ec3011c3ac6fcfd77271bb75">PixelIDValueType</a> type, unsigned int dimension, <a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1DataObject.html">itk::DataObject</a> *image)</td></tr>
+<tr class="memitem:a8b1318ae056ca7ccda06025b2c775db4" id="r_a8b1318ae056ca7ccda06025b2c775db4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8b1318ae056ca7ccda06025b2c775db4">InternalInitialization</a> (<a class="el" href="namespaceitk_1_1simple.html#aaf027344ec3011c3ac6fcfd77271bb75">PixelIDValueType</a> type, unsigned int dimension, <a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1DataObject.html">itk::DataObject</a> *image)</td></tr>
 <tr class="separator:a8b1318ae056ca7ccda06025b2c775db4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
@@ -741,7 +741,7 @@ template&lt;typename TImageType&gt; </div>
         <tr>
           <td class="memname">itk::simple::Image::Image </td>
           <td>(</td>
-          <td class="paramtype"><a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1SmartPointer.html">itk::SmartPointer</a>&lt; TImageType &gt;</td>          <td class="paramname"><span class="paramname"><em>image</em></span></td><td>)</td>
+          <td class="paramtype"><a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1SmartPointer.html">itk::SmartPointer</a>&lt; TImageType &gt;</td>          <td class="paramname"><span class="paramname"><em>image</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -936,7 +936,7 @@ template&lt;typename TImageType&gt; </div>
         <tr>
           <td class="memname"><a class="el" href="classitk_1_1simple_1_1PimpleImageBase.html">PimpleImageBase</a> * itk::simple::Image::DispatchedInternalInitialization </td>
           <td>(</td>
-          <td class="paramtype"><a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1DataObject.html">itk::DataObject</a> *</td>          <td class="paramname"><span class="paramname"><em>image</em></span></td><td>)</td>
+          <td class="paramtype"><a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1DataObject.html">itk::DataObject</a> *</td>          <td class="paramname"><span class="paramname"><em>image</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -989,12 +989,12 @@ template&lt;typename TImageType&gt; </div>
 </div><div class="memdoc">
 
 <p>Interpolate pixel value at a continuous index. </p>
-<p>This method is not supported for <a class="elRef" href="https://www.itk.org/Doxygen/html/classLabel.html">Label</a> pixel types.</p>
+<p>This method is not supported for <a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classLabel.html">Label</a> pixel types.</p>
 <p>The valid range of continuous index is [-0.5, size-0.5] for each dimension. An exception is thrown if index is out of bounds.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">index</td><td>The continuous index must be at least the length of the image dimension. </td></tr>
-    <tr><td class="paramname">interp</td><td>The interpolation type to use, only sitkNearest and sitkLinear are supported for <a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1Vector.html">Vector</a> and Complex pixel types.</td></tr>
+    <tr><td class="paramname">interp</td><td>The interpolation type to use, only sitkNearest and sitkLinear are supported for <a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1Vector.html">Vector</a> and Complex pixel types.</td></tr>
   </table>
   </dd>
 </dl>
@@ -1023,12 +1023,12 @@ template&lt;typename TImageType&gt; </div>
       </table>
 </div><div class="memdoc">
 <p>Interpolate pixel value at a physical point.</p>
-<p>This method is not supported for <a class="elRef" href="https://www.itk.org/Doxygen/html/classLabel.html">Label</a> pixel types.</p>
+<p>This method is not supported for <a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classLabel.html">Label</a> pixel types.</p>
 <p>An exception is thrown if the point is out of the defined region for the image.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">point</td><td>The physical point at which the interpolation is computed. </td></tr>
-    <tr><td class="paramname">interp</td><td>The interpolation type to use, only sitkNearest and sitkLinear are supported for <a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1Vector.html">Vector</a> and Complex pixel types.</td></tr>
+    <tr><td class="paramname">interp</td><td>The interpolation type to use, only sitkNearest and sitkLinear are supported for <a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1Vector.html">Vector</a> and Complex pixel types.</td></tr>
   </table>
   </dd>
 </dl>
@@ -1058,7 +1058,7 @@ template&lt;typename TImageType&gt; </div>
 <p>The size of the buffer is the number of components*Xsize*Ysize and then Zsize of a 3D image. The buffer should be accessed as a 1-D array. For example a 3D image buffer should be accessed: </p><div class="fragment"><div class="line">uint8_t *buffer = img-&gt;GetBufferAsUInt8();</div>
 <div class="line">buffer[c + numComponents*(x+xSize*(y+ySize*z))]</div>
 </div><!-- fragment --><p>The pointer to the buffer is not referenced counted. Additionally, while this image is made unique before returning the pointer, additional copying and usage may introduce unexpected aliasing of the image's buffer.</p>
-<p><a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
+<p><a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
 <p>The correct method for the current pixel type of the image must be called or else an exception will be generated. For vector pixel types the type of the component of the vector must be called.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#a3c27e845c3327ae8cf133db1750fd18b">Image::GetPixelIDValue</a> </dd></dl>
 
@@ -1084,7 +1084,7 @@ template&lt;typename TImageType&gt; </div>
 <p>The size of the buffer is the number of components*Xsize*Ysize and then Zsize of a 3D image. The buffer should be accessed as a 1-D array. For example a 3D image buffer should be accessed: </p><div class="fragment"><div class="line">uint8_t *buffer = img-&gt;GetBufferAsUInt8();</div>
 <div class="line">buffer[c + numComponents*(x+xSize*(y+ySize*z))]</div>
 </div><!-- fragment --><p>The pointer to the buffer is not referenced counted. Additionally, while this image is made unique before returning the pointer, additional copying and usage may introduce unexpected aliasing of the image's buffer.</p>
-<p><a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
+<p><a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
 <p>The correct method for the current pixel type of the image must be called or else an exception will be generated. For vector pixel types the type of the component of the vector must be called.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#a3c27e845c3327ae8cf133db1750fd18b">Image::GetPixelIDValue</a> </dd></dl>
 
@@ -1110,7 +1110,7 @@ template&lt;typename TImageType&gt; </div>
 <p>The size of the buffer is the number of components*Xsize*Ysize and then Zsize of a 3D image. The buffer should be accessed as a 1-D array. For example a 3D image buffer should be accessed: </p><div class="fragment"><div class="line">uint8_t *buffer = img-&gt;GetBufferAsUInt8();</div>
 <div class="line">buffer[c + numComponents*(x+xSize*(y+ySize*z))]</div>
 </div><!-- fragment --><p>The pointer to the buffer is not referenced counted. Additionally, while this image is made unique before returning the pointer, additional copying and usage may introduce unexpected aliasing of the image's buffer.</p>
-<p><a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
+<p><a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
 <p>The correct method for the current pixel type of the image must be called or else an exception will be generated. For vector pixel types the type of the component of the vector must be called.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#a3c27e845c3327ae8cf133db1750fd18b">Image::GetPixelIDValue</a> </dd></dl>
 
@@ -1136,7 +1136,7 @@ template&lt;typename TImageType&gt; </div>
 <p>The size of the buffer is the number of components*Xsize*Ysize and then Zsize of a 3D image. The buffer should be accessed as a 1-D array. For example a 3D image buffer should be accessed: </p><div class="fragment"><div class="line">uint8_t *buffer = img-&gt;GetBufferAsUInt8();</div>
 <div class="line">buffer[c + numComponents*(x+xSize*(y+ySize*z))]</div>
 </div><!-- fragment --><p>The pointer to the buffer is not referenced counted. Additionally, while this image is made unique before returning the pointer, additional copying and usage may introduce unexpected aliasing of the image's buffer.</p>
-<p><a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
+<p><a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
 <p>The correct method for the current pixel type of the image must be called or else an exception will be generated. For vector pixel types the type of the component of the vector must be called.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#a3c27e845c3327ae8cf133db1750fd18b">Image::GetPixelIDValue</a> </dd></dl>
 
@@ -1162,7 +1162,7 @@ template&lt;typename TImageType&gt; </div>
 <p>The size of the buffer is the number of components*Xsize*Ysize and then Zsize of a 3D image. The buffer should be accessed as a 1-D array. For example a 3D image buffer should be accessed: </p><div class="fragment"><div class="line">uint8_t *buffer = img-&gt;GetBufferAsUInt8();</div>
 <div class="line">buffer[c + numComponents*(x+xSize*(y+ySize*z))]</div>
 </div><!-- fragment --><p>The pointer to the buffer is not referenced counted. Additionally, while this image is made unique before returning the pointer, additional copying and usage may introduce unexpected aliasing of the image's buffer.</p>
-<p><a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
+<p><a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
 <p>The correct method for the current pixel type of the image must be called or else an exception will be generated. For vector pixel types the type of the component of the vector must be called.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#a3c27e845c3327ae8cf133db1750fd18b">Image::GetPixelIDValue</a> </dd></dl>
 
@@ -1188,7 +1188,7 @@ template&lt;typename TImageType&gt; </div>
 <p>The size of the buffer is the number of components*Xsize*Ysize and then Zsize of a 3D image. The buffer should be accessed as a 1-D array. For example a 3D image buffer should be accessed: </p><div class="fragment"><div class="line">uint8_t *buffer = img-&gt;GetBufferAsUInt8();</div>
 <div class="line">buffer[c + numComponents*(x+xSize*(y+ySize*z))]</div>
 </div><!-- fragment --><p>The pointer to the buffer is not referenced counted. Additionally, while this image is made unique before returning the pointer, additional copying and usage may introduce unexpected aliasing of the image's buffer.</p>
-<p><a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
+<p><a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
 <p>The correct method for the current pixel type of the image must be called or else an exception will be generated. For vector pixel types the type of the component of the vector must be called.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#a3c27e845c3327ae8cf133db1750fd18b">Image::GetPixelIDValue</a> </dd></dl>
 
@@ -1214,7 +1214,7 @@ template&lt;typename TImageType&gt; </div>
 <p>The size of the buffer is the number of components*Xsize*Ysize and then Zsize of a 3D image. The buffer should be accessed as a 1-D array. For example a 3D image buffer should be accessed: </p><div class="fragment"><div class="line">uint8_t *buffer = img-&gt;GetBufferAsUInt8();</div>
 <div class="line">buffer[c + numComponents*(x+xSize*(y+ySize*z))]</div>
 </div><!-- fragment --><p>The pointer to the buffer is not referenced counted. Additionally, while this image is made unique before returning the pointer, additional copying and usage may introduce unexpected aliasing of the image's buffer.</p>
-<p><a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
+<p><a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
 <p>The correct method for the current pixel type of the image must be called or else an exception will be generated. For vector pixel types the type of the component of the vector must be called.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#a3c27e845c3327ae8cf133db1750fd18b">Image::GetPixelIDValue</a> </dd></dl>
 
@@ -1240,7 +1240,7 @@ template&lt;typename TImageType&gt; </div>
 <p>The size of the buffer is the number of components*Xsize*Ysize and then Zsize of a 3D image. The buffer should be accessed as a 1-D array. For example a 3D image buffer should be accessed: </p><div class="fragment"><div class="line">uint8_t *buffer = img-&gt;GetBufferAsUInt8();</div>
 <div class="line">buffer[c + numComponents*(x+xSize*(y+ySize*z))]</div>
 </div><!-- fragment --><p>The pointer to the buffer is not referenced counted. Additionally, while this image is made unique before returning the pointer, additional copying and usage may introduce unexpected aliasing of the image's buffer.</p>
-<p><a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
+<p><a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
 <p>The correct method for the current pixel type of the image must be called or else an exception will be generated. For vector pixel types the type of the component of the vector must be called.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#a3c27e845c3327ae8cf133db1750fd18b">Image::GetPixelIDValue</a> </dd></dl>
 
@@ -1266,7 +1266,7 @@ template&lt;typename TImageType&gt; </div>
 <p>The size of the buffer is the number of components*Xsize*Ysize and then Zsize of a 3D image. The buffer should be accessed as a 1-D array. For example a 3D image buffer should be accessed: </p><div class="fragment"><div class="line">uint8_t *buffer = img-&gt;GetBufferAsUInt8();</div>
 <div class="line">buffer[c + numComponents*(x+xSize*(y+ySize*z))]</div>
 </div><!-- fragment --><p>The pointer to the buffer is not referenced counted. Additionally, while this image is made unique before returning the pointer, additional copying and usage may introduce unexpected aliasing of the image's buffer.</p>
-<p><a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
+<p><a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
 <p>The correct method for the current pixel type of the image must be called or else an exception will be generated. For vector pixel types the type of the component of the vector must be called.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#a3c27e845c3327ae8cf133db1750fd18b">Image::GetPixelIDValue</a> </dd></dl>
 
@@ -1292,7 +1292,7 @@ template&lt;typename TImageType&gt; </div>
 <p>The size of the buffer is the number of components*Xsize*Ysize and then Zsize of a 3D image. The buffer should be accessed as a 1-D array. For example a 3D image buffer should be accessed: </p><div class="fragment"><div class="line">uint8_t *buffer = img-&gt;GetBufferAsUInt8();</div>
 <div class="line">buffer[c + numComponents*(x+xSize*(y+ySize*z))]</div>
 </div><!-- fragment --><p>The pointer to the buffer is not referenced counted. Additionally, while this image is made unique before returning the pointer, additional copying and usage may introduce unexpected aliasing of the image's buffer.</p>
-<p><a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
+<p><a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
 <p>The correct method for the current pixel type of the image must be called or else an exception will be generated. For vector pixel types the type of the component of the vector must be called.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#a3c27e845c3327ae8cf133db1750fd18b">Image::GetPixelIDValue</a> </dd></dl>
 
@@ -1318,7 +1318,7 @@ template&lt;typename TImageType&gt; </div>
 <p>The size of the buffer is the number of components*Xsize*Ysize and then Zsize of a 3D image. The buffer should be accessed as a 1-D array. For example a 3D image buffer should be accessed: </p><div class="fragment"><div class="line">uint8_t *buffer = img-&gt;GetBufferAsUInt8();</div>
 <div class="line">buffer[c + numComponents*(x+xSize*(y+ySize*z))]</div>
 </div><!-- fragment --><p>The pointer to the buffer is not referenced counted. Additionally, while this image is made unique before returning the pointer, additional copying and usage may introduce unexpected aliasing of the image's buffer.</p>
-<p><a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
+<p><a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
 <p>The correct method for the current pixel type of the image must be called or else an exception will be generated. For vector pixel types the type of the component of the vector must be called.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#a3c27e845c3327ae8cf133db1750fd18b">Image::GetPixelIDValue</a> </dd></dl>
 
@@ -1344,7 +1344,7 @@ template&lt;typename TImageType&gt; </div>
 <p>The size of the buffer is the number of components*Xsize*Ysize and then Zsize of a 3D image. The buffer should be accessed as a 1-D array. For example a 3D image buffer should be accessed: </p><div class="fragment"><div class="line">uint8_t *buffer = img-&gt;GetBufferAsUInt8();</div>
 <div class="line">buffer[c + numComponents*(x+xSize*(y+ySize*z))]</div>
 </div><!-- fragment --><p>The pointer to the buffer is not referenced counted. Additionally, while this image is made unique before returning the pointer, additional copying and usage may introduce unexpected aliasing of the image's buffer.</p>
-<p><a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
+<p><a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
 <p>The correct method for the current pixel type of the image must be called or else an exception will be generated. For vector pixel types the type of the component of the vector must be called.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#a3c27e845c3327ae8cf133db1750fd18b">Image::GetPixelIDValue</a> </dd></dl>
 
@@ -1370,7 +1370,7 @@ template&lt;typename TImageType&gt; </div>
 <p>The size of the buffer is the number of components*Xsize*Ysize and then Zsize of a 3D image. The buffer should be accessed as a 1-D array. For example a 3D image buffer should be accessed: </p><div class="fragment"><div class="line">uint8_t *buffer = img-&gt;GetBufferAsUInt8();</div>
 <div class="line">buffer[c + numComponents*(x+xSize*(y+ySize*z))]</div>
 </div><!-- fragment --><p>The pointer to the buffer is not referenced counted. Additionally, while this image is made unique before returning the pointer, additional copying and usage may introduce unexpected aliasing of the image's buffer.</p>
-<p><a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
+<p><a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
 <p>The correct method for the current pixel type of the image must be called or else an exception will be generated. For vector pixel types the type of the component of the vector must be called.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#a3c27e845c3327ae8cf133db1750fd18b">Image::GetPixelIDValue</a> </dd></dl>
 
@@ -1396,7 +1396,7 @@ template&lt;typename TImageType&gt; </div>
 <p>The size of the buffer is the number of components*Xsize*Ysize and then Zsize of a 3D image. The buffer should be accessed as a 1-D array. For example a 3D image buffer should be accessed: </p><div class="fragment"><div class="line">uint8_t *buffer = img-&gt;GetBufferAsUInt8();</div>
 <div class="line">buffer[c + numComponents*(x+xSize*(y+ySize*z))]</div>
 </div><!-- fragment --><p>The pointer to the buffer is not referenced counted. Additionally, while this image is made unique before returning the pointer, additional copying and usage may introduce unexpected aliasing of the image's buffer.</p>
-<p><a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
+<p><a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
 <p>The correct method for the current pixel type of the image must be called or else an exception will be generated. For vector pixel types the type of the component of the vector must be called.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#a3c27e845c3327ae8cf133db1750fd18b">Image::GetPixelIDValue</a> </dd></dl>
 
@@ -1422,7 +1422,7 @@ template&lt;typename TImageType&gt; </div>
 <p>The size of the buffer is the number of components*Xsize*Ysize and then Zsize of a 3D image. The buffer should be accessed as a 1-D array. For example a 3D image buffer should be accessed: </p><div class="fragment"><div class="line">uint8_t *buffer = img-&gt;GetBufferAsUInt8();</div>
 <div class="line">buffer[c + numComponents*(x+xSize*(y+ySize*z))]</div>
 </div><!-- fragment --><p>The pointer to the buffer is not referenced counted. Additionally, while this image is made unique before returning the pointer, additional copying and usage may introduce unexpected aliasing of the image's buffer.</p>
-<p><a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
+<p><a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
 <p>The correct method for the current pixel type of the image must be called or else an exception will be generated. For vector pixel types the type of the component of the vector must be called.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#a3c27e845c3327ae8cf133db1750fd18b">Image::GetPixelIDValue</a> </dd></dl>
 
@@ -1448,7 +1448,7 @@ template&lt;typename TImageType&gt; </div>
 <p>The size of the buffer is the number of components*Xsize*Ysize and then Zsize of a 3D image. The buffer should be accessed as a 1-D array. For example a 3D image buffer should be accessed: </p><div class="fragment"><div class="line">uint8_t *buffer = img-&gt;GetBufferAsUInt8();</div>
 <div class="line">buffer[c + numComponents*(x+xSize*(y+ySize*z))]</div>
 </div><!-- fragment --><p>The pointer to the buffer is not referenced counted. Additionally, while this image is made unique before returning the pointer, additional copying and usage may introduce unexpected aliasing of the image's buffer.</p>
-<p><a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
+<p><a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
 <p>The correct method for the current pixel type of the image must be called or else an exception will be generated. For vector pixel types the type of the component of the vector must be called.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#a3c27e845c3327ae8cf133db1750fd18b">Image::GetPixelIDValue</a> </dd></dl>
 
@@ -1474,7 +1474,7 @@ template&lt;typename TImageType&gt; </div>
 <p>The size of the buffer is the number of components*Xsize*Ysize and then Zsize of a 3D image. The buffer should be accessed as a 1-D array. For example a 3D image buffer should be accessed: </p><div class="fragment"><div class="line">uint8_t *buffer = img-&gt;GetBufferAsUInt8();</div>
 <div class="line">buffer[c + numComponents*(x+xSize*(y+ySize*z))]</div>
 </div><!-- fragment --><p>The pointer to the buffer is not referenced counted. Additionally, while this image is made unique before returning the pointer, additional copying and usage may introduce unexpected aliasing of the image's buffer.</p>
-<p><a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
+<p><a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
 <p>The correct method for the current pixel type of the image must be called or else an exception will be generated. For vector pixel types the type of the component of the vector must be called.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#a3c27e845c3327ae8cf133db1750fd18b">Image::GetPixelIDValue</a> </dd></dl>
 
@@ -1500,7 +1500,7 @@ template&lt;typename TImageType&gt; </div>
 <p>The size of the buffer is the number of components*Xsize*Ysize and then Zsize of a 3D image. The buffer should be accessed as a 1-D array. For example a 3D image buffer should be accessed: </p><div class="fragment"><div class="line">uint8_t *buffer = img-&gt;GetBufferAsUInt8();</div>
 <div class="line">buffer[c + numComponents*(x+xSize*(y+ySize*z))]</div>
 </div><!-- fragment --><p>The pointer to the buffer is not referenced counted. Additionally, while this image is made unique before returning the pointer, additional copying and usage may introduce unexpected aliasing of the image's buffer.</p>
-<p><a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
+<p><a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
 <p>The correct method for the current pixel type of the image must be called or else an exception will be generated. For vector pixel types the type of the component of the vector must be called.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#a3c27e845c3327ae8cf133db1750fd18b">Image::GetPixelIDValue</a> </dd></dl>
 
@@ -1526,7 +1526,7 @@ template&lt;typename TImageType&gt; </div>
 <p>The size of the buffer is the number of components*Xsize*Ysize and then Zsize of a 3D image. The buffer should be accessed as a 1-D array. For example a 3D image buffer should be accessed: </p><div class="fragment"><div class="line">uint8_t *buffer = img-&gt;GetBufferAsUInt8();</div>
 <div class="line">buffer[c + numComponents*(x+xSize*(y+ySize*z))]</div>
 </div><!-- fragment --><p>The pointer to the buffer is not referenced counted. Additionally, while this image is made unique before returning the pointer, additional copying and usage may introduce unexpected aliasing of the image's buffer.</p>
-<p><a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
+<p><a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
 <p>The correct method for the current pixel type of the image must be called or else an exception will be generated. For vector pixel types the type of the component of the vector must be called.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#a3c27e845c3327ae8cf133db1750fd18b">Image::GetPixelIDValue</a> </dd></dl>
 <dl class="section examples"><dt>Examples</dt><dd><a class="el" href="BufferImportExport_8cxx-example.html#a10">BufferImportExport.cxx</a>.</dd>
@@ -1554,7 +1554,7 @@ template&lt;typename TImageType&gt; </div>
 <p>The size of the buffer is the number of components*Xsize*Ysize and then Zsize of a 3D image. The buffer should be accessed as a 1-D array. For example a 3D image buffer should be accessed: </p><div class="fragment"><div class="line">uint8_t *buffer = img-&gt;GetBufferAsUInt8();</div>
 <div class="line">buffer[c + numComponents*(x+xSize*(y+ySize*z))]</div>
 </div><!-- fragment --><p>The pointer to the buffer is not referenced counted. Additionally, while this image is made unique before returning the pointer, additional copying and usage may introduce unexpected aliasing of the image's buffer.</p>
-<p><a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
+<p><a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
 <p>The correct method for the current pixel type of the image must be called or else an exception will be generated. For vector pixel types the type of the component of the vector must be called.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#a3c27e845c3327ae8cf133db1750fd18b">Image::GetPixelIDValue</a> </dd></dl>
 
@@ -1580,7 +1580,7 @@ template&lt;typename TImageType&gt; </div>
 <p>The size of the buffer is the number of components*Xsize*Ysize and then Zsize of a 3D image. The buffer should be accessed as a 1-D array. For example a 3D image buffer should be accessed: </p><div class="fragment"><div class="line">uint8_t *buffer = img-&gt;GetBufferAsUInt8();</div>
 <div class="line">buffer[c + numComponents*(x+xSize*(y+ySize*z))]</div>
 </div><!-- fragment --><p>The pointer to the buffer is not referenced counted. Additionally, while this image is made unique before returning the pointer, additional copying and usage may introduce unexpected aliasing of the image's buffer.</p>
-<p><a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
+<p><a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
 <p>The correct method for the current pixel type of the image must be called or else an exception will be generated. For vector pixel types the type of the component of the vector must be called.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#a3c27e845c3327ae8cf133db1750fd18b">Image::GetPixelIDValue</a> </dd></dl>
 
@@ -1606,7 +1606,7 @@ template&lt;typename TImageType&gt; </div>
 <p>The size of the buffer is the number of components*Xsize*Ysize and then Zsize of a 3D image. The buffer should be accessed as a 1-D array. For example a 3D image buffer should be accessed: </p><div class="fragment"><div class="line">uint8_t *buffer = img-&gt;GetBufferAsUInt8();</div>
 <div class="line">buffer[c + numComponents*(x+xSize*(y+ySize*z))]</div>
 </div><!-- fragment --><p>The pointer to the buffer is not referenced counted. Additionally, while this image is made unique before returning the pointer, additional copying and usage may introduce unexpected aliasing of the image's buffer.</p>
-<p><a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
+<p><a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1Vector.html">Vector</a> and Complex pixel types are both accessed via the appropriate component type method.</p>
 <p>The correct method for the current pixel type of the image must be called or else an exception will be generated. For vector pixel types the type of the component of the vector must be called.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#a3c27e845c3327ae8cf133db1750fd18b">Image::GetPixelIDValue</a> </dd></dl>
 
@@ -1704,7 +1704,7 @@ template&lt;typename TImageType&gt; </div>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1DataObject.html">itk::DataObject</a> * itk::simple::Image::GetITKBase </td>
+          <td class="memname"><a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1DataObject.html">itk::DataObject</a> * itk::simple::Image::GetITKBase </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -1712,8 +1712,8 @@ template&lt;typename TImageType&gt; </div>
       </table>
 </div><div class="memdoc">
 <p>Get access to internal ITK data object.</p>
-<p>The return value should immediately be assigned to as <a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1SmartPointer.html">itk::SmartPointer</a>.</p>
-<p>In many cases the value may need to be dynamically casted to the actual image type. The <a class="el" href="#a3c27e845c3327ae8cf133db1750fd18b">GetPixelIDValue()</a> method should return an PixelID which identifies the image type which the <a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1DataObject.html">DataObject</a> points to.</p>
+<p>The return value should immediately be assigned to as <a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1SmartPointer.html">itk::SmartPointer</a>.</p>
+<p>In many cases the value may need to be dynamically casted to the actual image type. The <a class="el" href="#a3c27e845c3327ae8cf133db1750fd18b">GetPixelIDValue()</a> method should return an PixelID which identifies the image type which the <a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1DataObject.html">DataObject</a> points to.</p>
 <p>If this object has been moved, then nullptr is returned. </p>
 <dl class="section examples"><dt>Examples</dt><dd><a class="el" href="ITKIntegration_2ITKIntegration_8cxx-example.html#a11">ITKIntegration/ITKIntegration.cxx</a>.</dd>
 </dl>
@@ -1729,7 +1729,7 @@ template&lt;typename TImageType&gt; </div>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">const <a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1DataObject.html">itk::DataObject</a> * itk::simple::Image::GetITKBase </td>
+          <td class="memname">const <a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1DataObject.html">itk::DataObject</a> * itk::simple::Image::GetITKBase </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -1737,8 +1737,8 @@ template&lt;typename TImageType&gt; </div>
       </table>
 </div><div class="memdoc">
 <p>Get access to internal ITK data object.</p>
-<p>The return value should immediately be assigned to as <a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1SmartPointer.html">itk::SmartPointer</a>.</p>
-<p>In many cases the value may need to be dynamically casted to the actual image type. The <a class="el" href="#a3c27e845c3327ae8cf133db1750fd18b">GetPixelIDValue()</a> method should return an PixelID which identifies the image type which the <a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1DataObject.html">DataObject</a> points to.</p>
+<p>The return value should immediately be assigned to as <a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1SmartPointer.html">itk::SmartPointer</a>.</p>
+<p>In many cases the value may need to be dynamically casted to the actual image type. The <a class="el" href="#a3c27e845c3327ae8cf133db1750fd18b">GetPixelIDValue()</a> method should return an PixelID which identifies the image type which the <a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1DataObject.html">DataObject</a> points to.</p>
 <p>If this object has been moved, then nullptr is returned. </p>
 
 </div>
@@ -2616,7 +2616,7 @@ template&lt;typename TImageType&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1DataObject.html">itk::DataObject</a> *</td>          <td class="paramname"><span class="paramname"><em>image</em></span>&#160;)</td>
+          <td class="paramtype"><a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1DataObject.html">itk::DataObject</a> *</td>          <td class="paramname"><span class="paramname"><em>image</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -2729,7 +2729,7 @@ template&lt;typename TImageType&gt; </div>
 </div><div class="memdoc">
 
 <p>Performs actually coping if needed to make object unique. </p>
-<p>The <a class="el" href="classitk_1_1simple_1_1Image.html" title="The Image class for SimpleITK.">Image</a> class by default performs lazy coping and assignment. This method make sure that coping actually happens to the <a class="elRef" href="https://www.itk.org/Doxygen/html/classitk_1_1Image.html">itk::Image</a> pointed to is only pointed to by this object. </p>
+<p>The <a class="el" href="classitk_1_1simple_1_1Image.html" title="The Image class for SimpleITK.">Image</a> class by default performs lazy coping and assignment. This method make sure that coping actually happens to the <a class="elRef" href="https://docs.itk.org/projects/doxygen/en/latest/classitk_1_1Image.html">itk::Image</a> pointed to is only pointed to by this object. </p>
 
 </div>
 </div>
